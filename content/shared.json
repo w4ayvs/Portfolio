@@ -3,12 +3,36 @@
   "email": "anasaitelasri@gmail.com",
   "linkedin": "https://www.linkedin.com/in/anas-ait-elasri/",
   "cv": "CV_Anas_Ait_Elasri.pdf",
+  "letter": "Lettre_de_motivation_Anas_Ait_Elasri.pdf",
   "theme_color_dark": "#081018",
   "theme_color_light": "#f4f0e6",
-  "project_order": ["incident", "packet-tracer", "wireshark", "automatisation"],
+  "project_order": [
+    "incident",
+    "packet-tracer",
+    "wireshark",
+    "automatisation"
+  ],
   "languages": [
-    {"code": "fr", "dir": "ltr", "lang_name": "Français", "locale": "fr_FR", "output": "index.html"},
-    {"code": "en", "dir": "ltr", "lang_name": "English", "locale": "en_GB", "output": "en/index.html"},
-    {"code": "ar", "dir": "rtl", "lang_name": "العربية", "locale": "ar_MA", "output": "ar/index.html"}
+    {
+      "code": "fr",
+      "dir": "ltr",
+      "lang_name": "Français",
+      "locale": "fr_FR",
+      "output": "index.html"
+    },
+    {
+      "code": "en",
+      "dir": "ltr",
+      "lang_name": "English",
+      "locale": "en_GB",
+      "output": "en/index.html"
+    },
+    {
+      "code": "ar",
+      "dir": "rtl",
+      "lang_name": "العربية",
+      "locale": "ar_MA",
+      "output": "ar/index.html"
+    }
   ]
 }
