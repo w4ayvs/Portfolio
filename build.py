@@ -27,6 +27,7 @@ ICON_PATHS = {
     "copy": '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/>',
     "external": '<path d="M14 4h6v6M20 4l-9 9M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/>',
     "download": '<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',
+    "file": '<path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9.5 12h5M9.5 16h5"/>',
     "arrow-up": '<path d="M12 19V5M6 11l6-6 6 6"/>',
     "mail": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/>',
     "link": '<path d="M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-2 2a5 5 0 0 0 7.1 7.1l1-1"/>',
@@ -62,6 +63,19 @@ def prompt_line(command_html: str, cls: str = "prompt-line") -> str:
         '<span class="prompt-user">anas@portfolio</span><span class="prompt-sep">:</span>'
         '<span class="prompt-path">~</span><span class="prompt-dollar">$</span>'
         f'<span class="prompt-cmd">{command_html}</span></p>'
+    )
+
+
+def doc_pair(view_cls: str, href: str, label: str, tag: str, dl_label: str) -> str:
+    """A 'view' link (opens the PDF in a new tab) joined to a download-icon button for the same file."""
+    tag_html = f'<span class="btn-tag">{esc(tag)}</span>' if tag else ""
+    return (
+        f'<span class="doc-pair">'
+        f'<a class="btn {view_cls} doc-view" href="{href}" target="_blank" rel="noopener">'
+        f'<span class="btn-icon">{icon("file")}</span><span>{esc(label)}</span>{tag_html}</a>'
+        f'<a class="btn {view_cls} doc-dl" href="{href}" download aria-label="{esc(dl_label)}" title="{esc(dl_label)}">'
+        f'<span class="btn-icon">{icon("download")}</span></a>'
+        f'</span>'
     )
 
 
@@ -140,6 +154,9 @@ def hero_html(d: dict, shared: dict, asset: str) -> str:
         for s in h["snapshot"]
     )
     cv = f'{asset}{esc(shared["cv"])}'
+    letter = f'{asset}{esc(shared["letter"])}'
+    cv_pair = doc_pair("btn-primary", cv, h["cta_cv"], h["cv_note"], ui["dl_cv"])
+    letter_pair = doc_pair("btn-ghost", letter, h["cta_letter"], "", ui["dl_letter"])
     return f"""<section class="hero" aria-label="{esc(ui["hero_label"])}">
   <div class="container hero-grid">
     <div class="hero-copy">
@@ -149,7 +166,8 @@ def hero_html(d: dict, shared: dict, asset: str) -> str:
       <p class="lead">{esc(h["lead"])}</p>
       <ul class="status-chips" aria-label="{esc(ui["hero_label"])}">{chips}</ul>
       <div class="actions hero-actions">
-        <a class="btn btn-primary" href="{cv}" download><span class="btn-icon">{icon("download")}</span><span>{esc(h["cta_cv"])}</span><span class="btn-tag">{esc(h["cv_note"])}</span></a>
+        {cv_pair}
+        {letter_pair}
         <a class="btn btn-ghost" href="#contact"><span class="btn-icon">{icon("mail")}</span><span>{esc(h["cta_contact"])}</span></a>
         <button class="btn btn-ghost" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span><span>{esc(h["cta_terminal"])}</span></button>
       </div>
@@ -440,7 +458,11 @@ def goals_html(d: dict) -> str:
 def contact_html(d: dict, shared: dict, asset: str) -> str:
     c = d["contact"]
     email = shared["email"]
+    ui = d["ui"]
     cv = f'{asset}{esc(shared["cv"])}'
+    letter = f'{asset}{esc(shared["letter"])}'
+    cv_pair = doc_pair("btn-ghost", cv, c["cv"], "", ui["dl_cv"])
+    letter_pair = doc_pair("btn-ghost", letter, c["letter"], "", ui["dl_letter"])
     subject = c["prompt_subject"].replace('"', "")
     mail_cmd = f'mail -s &quot;{esc(subject)}&quot; {esc(email)}'
     head = section_head(d, c["kicker"], c["title"], "contact")
@@ -462,7 +484,8 @@ def contact_html(d: dict, shared: dict, asset: str) -> str:
           <p class="contact-status">{esc(c["status"])}</p>
           <div class="actions contact-actions">
             <a class="btn btn-primary" href="{esc(shared["linkedin"])}" target="_blank" rel="noopener noreferrer"><span class="btn-icon">{icon("link")}</span><span>{esc(c["linkedin"])}</span><span class="btn-icon btn-icon-end">{icon("external")}</span></a>
-            <a class="btn btn-ghost" href="{cv}" download><span class="btn-icon">{icon("download")}</span><span>{esc(c["cv"])}</span></a>
+            {cv_pair}
+            {letter_pair}
             <button class="btn btn-ghost" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span><span>{esc(c["terminal"])}</span></button>
           </div>
           <p class="sr" id="copy-status" role="status" aria-live="polite"></p>
@@ -538,6 +561,7 @@ def build_page(code: str, core: dict, shared: dict, langs: dict, year: int) -> s
     info = langs[code]
     ui = core["ui"]
     cv = f'{asset}{esc(shared["cv"])}'
+    letter = f'{asset}{esc(shared["letter"])}'
     page = f"""<!DOCTYPE html>
 <html lang="{code}" dir="{info["dir"]}" data-theme="dark">
 <head>
@@ -582,6 +606,7 @@ def build_page(code: str, core: dict, shared: dict, langs: dict, year: int) -> s
     "terminal": core["terminal"],
     "contactEmail": shared["email"],
     "cvUrl": cv,
+    "letterUrl": letter,
     "projectCounts": {"many": ui["project_count"], "one": ui["project_count_one"]},
 }, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script src="{asset}assets/js/main.js" defer></script>
