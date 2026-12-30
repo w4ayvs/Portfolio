@@ -1,667 +1,242 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anas Ait Elasri · Technicien en infrastructure digitale, support IT et Help Desk</title>
 <meta name="description" content="Portfolio d’Anas Ait Elasri, technicien diplômé en infrastructure digitale (option cybersécurité), orienté support IT et Help Desk : compétences, projets, parcours et CV.">
-<meta name="theme-color" content="#0c1a24">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-<!--
-  COMMENT MODIFIER CE SITE (voir README.md)
-  1. Mets ton CV final dans le même dossier, nommé : CV_Anas_AitElasri.pdf
-  2. Ajoute tes captures d’écran dans le dossier images/ avec les noms indiqués dans les <img> (si le fichier
-     n’existe pas, l’emplacement disparaît tout seul).
-  3. Pour afficher un lien de projet (GitHub, etc.) : retire l’attribut hidden de la balise <a class="projet-lien"> et mets l’adresse dans href.
-  4. Ne mets jamais de clé d’API, de mot de passe ni de données de clients dans ce site ou dans tes dépôts.
--->
-
-<style>
-  :root {
-    --bg: #0c1a24;
-    --panel: #12242f;
-    --rule: #264152;
-    --text: #e3ecf0;
-    --muted: #93a9b5;
-    --accent: #f2b134;
-    --on-accent: #0c1a24;
-    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 400 1.0625rem/1.65 var(--sans);
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--accent); text-underline-offset: 3px; }
-  a:hover { text-decoration-thickness: 2px; }
-  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .skip { position: absolute; left: 1rem; top: -4rem; background: var(--accent); color: var(--on-accent); padding: .5rem .9rem; z-index: 20; }
-  .skip:focus { top: 1rem; }
-  .wrap { width: min(1060px, 100% - 2.5rem); margin-inline: auto; }
-
-  /* navigation */
-  header.nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
-  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; }
-  .logo { font: 600 1rem var(--mono); color: var(--text); text-decoration: none; }
-  .logo span { color: var(--accent); }
-  nav { min-width: 0; overflow-x: auto; scrollbar-width: none; }
-  nav::-webkit-scrollbar { display: none; }
-  nav ul { display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0; width: max-content; }
-  nav a { color: var(--muted); text-decoration: none; font-size: .95rem; white-space: nowrap; }
-  nav a:hover { color: var(--text); }
-
-  /* hero */
-  .hero { padding: 4.5rem 0 4rem; border-bottom: 1px solid var(--rule); }
-  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem; align-items: center; }
-  h1 { font: 600 clamp(2.4rem, 5.5vw, 3.7rem)/1.05 var(--mono); letter-spacing: -.03em; margin: 0 0 1.1rem; }
-  .role { font: 500 1.15rem/1.45 var(--sans); color: var(--accent); margin: 0 0 1.1rem; }
-  .lead { max-width: 34rem; color: var(--text); margin: 0 0 1.8rem; }
-  .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
-  .btn { display: inline-block; padding: .7rem 1.2rem; border: 1.5px solid var(--accent); color: var(--accent); text-decoration: none; font-weight: 500; border-radius: 3px; transition: background .15s, color .15s; }
-  .btn:hover { background: var(--accent); color: var(--on-accent); }
-  .btn.plein { background: var(--accent); color: var(--on-accent); }
-  .btn.plein:hover { background: transparent; color: var(--accent); }
-
-  /* méthode en 4 étapes */
-  .methode { border: 1px solid var(--rule); background: var(--panel); border-radius: 4px; overflow: hidden; }
-  .methode-bar { padding: .55rem .9rem; border-bottom: 1px solid var(--rule); font: 500 .8rem var(--mono); color: var(--muted); }
-  .methode ol { list-style: none; margin: 0; padding: .3rem 0; }
-  .methode li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); gap: .9rem; padding: .85rem .9rem; border-left: 3px solid transparent; }
-  .methode .num { width: 2rem; height: 2rem; border: 1.5px solid var(--accent); border-radius: 50%; display: grid; place-items: center; font: 600 .9rem var(--mono); color: var(--accent); }
-  .methode h3 { font: 600 1rem/1.3 var(--sans); margin: .1rem 0 .15rem; }
-  .methode p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
-  .methode li.cache { opacity: 0; }
-  .methode li.on { border-left-color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); }
-  .methode li.on .num { background: var(--accent); color: var(--on-accent); }
-  .methode .methode-note { padding: .7rem .9rem; border-top: 1px solid var(--rule); font-size: .85rem; }
-
-  /* sections */
-  section { padding: 4.2rem 0; border-bottom: 1px solid var(--rule); }
-  h2 { font: 600 1.6rem/1.2 var(--mono); letter-spacing: -.02em; margin: 0 0 2rem; }
-  h3 { font: 600 1.15rem/1.35 var(--sans); margin: 0 0 .4rem; }
-  .cols { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 2.5rem; }
-  .cols > h2 { margin: 0; }
-  .texte { max-width: 38rem; }
-  .texte p { margin: 0 0 1rem; }
-
-  /* compétences */
-  .legende { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 0 0 1.6rem; font-size: .9rem; color: var(--muted); }
-  .groupe { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
-  .groupe:last-of-type { border-bottom: 1px solid var(--rule); }
-  .groupe h3 { font-size: 1rem; margin: 0; }
-  .liste { display: flex; flex-wrap: wrap; gap: .5rem .5rem; list-style: none; margin: 0; padding: 0; }
-  .liste li { display: inline-flex; align-items: center; gap: .5rem; font-size: .95rem; padding: .2rem .7rem .2rem .55rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--panel); }
-  .liste li::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; border: 2px solid var(--accent); }
-  .liste li.p::before { background: var(--accent); }
-  .legende span::before { content: ""; display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; border: 2px solid var(--accent); margin-right: .5rem; }
-  .legende span.p::before { background: var(--accent); }
-
-  /* projets */
-  .projet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 17rem); gap: 2rem; padding: 1.8rem 0; border-top: 1px solid var(--rule); }
-  .projet:last-of-type { border-bottom: 1px solid var(--rule); }
-  .type { font: 500 .85rem var(--mono); color: var(--accent); margin: 0 0 .35rem; }
-  .projet p { margin: 0 0 .9rem; max-width: 36rem; }
-  .outils { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0 0 .9rem; padding: 0; }
-  .outils li { font: 400 .8rem var(--mono); color: var(--muted); border: 1px solid var(--rule); border-radius: 3px; padding: .1rem .5rem; }
-  .projet figure { margin: 0; }
-  .projet img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 3px; display: block; }
-  .projet figcaption { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
-
-  /* fiche d'incident */
-  details.fiche { border: 1px solid var(--rule); background: var(--panel); border-radius: 4px; margin-top: .4rem; max-width: 40rem; }
-  details.fiche summary { cursor: pointer; padding: .8rem 1rem; font: 500 .9rem var(--mono); color: var(--accent); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-  details.fiche summary::-webkit-details-marker { display: none; }
-  details.fiche summary::after { content: "+"; font-size: 1.2rem; line-height: 1; }
-  details.fiche[open] summary::after { content: "−"; }
-  details.fiche[open] summary { border-bottom: 1px solid var(--rule); }
-  .fiche dl { margin: 0; padding: .4rem 1rem 1rem; }
-  .fiche dt { font: 500 .85rem var(--mono); color: var(--muted); margin-top: .9rem; }
-  .fiche dd { margin: .15rem 0 0; }
-
-  /* parcours */
-  .frise { list-style: none; margin: 0; padding: 0 0 0 1.4rem; border-left: 2px solid var(--rule); }
-  .frise li { position: relative; padding: 0 0 1.8rem 1rem; }
-  .frise li::before { content: ""; position: absolute; left: -2.02rem; top: .5rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
-  .frise li.cours::before { background: var(--accent); }
-  .date { font: 500 .85rem var(--mono); color: var(--accent); margin: 0 0 .2rem; }
-  .frise p { margin: .2rem 0 0; max-width: 36rem; color: var(--muted); }
-  .frise h3 { margin: 0; }
-  .deux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
-  .petit { list-style: none; padding: 0; margin: 0; }
-  .petit li { padding: .7rem 0; border-top: 1px solid var(--rule); }
-  .petit li:last-child { border-bottom: 1px solid var(--rule); }
-  .petit small { display: block; color: var(--muted); font-size: .88rem; }
-
-  /* contact */
-  .contact a.grand { font: 500 clamp(1.1rem, 3vw, 1.6rem) var(--mono); word-break: break-all; }
-  .contact p { max-width: 36rem; }
-  footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .9rem; }
-
-  /* phases de la frise */
-  .phase { font: 600 .95rem var(--mono); color: var(--accent); margin: 2.4rem 0 1.2rem; }
-  .frise-bloc > .phase:first-child { margin-top: 0; }
-  .frise-bloc { margin-bottom: 3rem; }
-
-  /* cours */
-  .intro { color: var(--muted); max-width: 38rem; margin: -1rem 0 2rem; }
-  .modules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
-  .modules h3 { font: 600 .95rem var(--mono); color: var(--accent); margin: 0 0 .8rem; }
-  .modules dl { margin: 0; }
-  .modules dl > div { padding: .85rem 0; border-top: 1px solid var(--rule); }
-  .modules dl > div:last-child { border-bottom: 1px solid var(--rule); }
-  .modules dt { font-weight: 600; line-height: 1.35; }
-  .modules dd { margin: .25rem 0 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
-
-  /* objectifs */
-  .sous { margin-top: 3.6rem; }
-  .sous:first-of-type { margin-top: 0; }
-  .sous > h3 { font: 600 1.2rem/1.3 var(--mono); margin: 0 0 .6rem; }
-  .sous > .intro { margin: 0 0 1.6rem; }
-  .swot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
-  .swot > div { background: var(--panel); padding: 1.3rem 1.4rem; }
-  .swot h4 { font: 600 1rem var(--mono); color: var(--accent); margin: 0; }
-  .swot small { display: block; color: var(--muted); font-size: .85rem; margin: .1rem 0 .7rem; }
-  .swot ul { margin: 0; padding-left: 1.1rem; }
-  .swot li { margin: .4rem 0; line-height: 1.5; }
-  .objectif { font: 500 1.25rem/1.5 var(--sans); max-width: 40rem; margin: 0 0 1.4rem; }
-  .smart { margin: 0; }
-  .smart > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1rem; padding: .9rem 0; border-top: 1px solid var(--rule); }
-  .smart > div:last-child { border-bottom: 1px solid var(--rule); }
-  .smart dt { font: 500 .9rem var(--mono); color: var(--accent); }
-  .smart dd { margin: 0; }
-  .vision { max-width: 40rem; margin: 1.6rem 0 0; color: var(--muted); }
-  .plan { list-style: none; margin: 0; padding: 0; }
-  .plan li { display: grid; grid-template-columns: 1.8rem minmax(0, 1.5fr) minmax(0, .8fr) minmax(0, 1.1fr); gap: 1.2rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
-  .plan li:last-child { border-bottom: 1px solid var(--rule); }
-  .plan .n { font: 600 .9rem var(--mono); color: var(--accent); padding-top: .15rem; }
-  .plan h4 { margin: 0 0 .15rem; font: 600 1rem/1.4 var(--sans); }
-  .plan p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
-  .plan .lib { display: block; font: 500 .78rem var(--mono); color: var(--muted); margin-bottom: .15rem; }
-
-  @media (max-width: 860px) {
-    .hero .wrap, .cols, .projet, .deux, .groupe { grid-template-columns: minmax(0, 1fr); }
-    .hero .wrap { gap: 2.2rem; }
-    .cols { gap: 1.2rem; }
-    .cols > h2 { margin-bottom: .6rem; }
-    .deux { gap: 2.5rem; }
-    .groupe { gap: .6rem; }
-    section { padding: 3rem 0; }
-    nav ul { gap: 1rem; }
-    .modules, .swot, .smart > div { grid-template-columns: minmax(0, 1fr); }
-    .modules { gap: 2rem; }
-    .smart > div { gap: .2rem; }
-    .plan li { grid-template-columns: 1.8rem minmax(0, 1fr); gap: .6rem 1rem; }
-    .plan li > div:nth-of-type(2), .plan li > div:nth-of-type(3) { grid-column: 2; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .btn { transition: none; }
-  }
-</style>
+<meta name="theme-color" content="#081018">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anas Ait Elasri">
+<meta property="og:title" content="Anas Ait Elasri · Technicien en infrastructure digitale, support IT et Help Desk">
+<meta property="og:description" content="Portfolio d’Anas Ait Elasri, technicien diplômé en infrastructure digitale (option cybersécurité), orienté support IT et Help Desk : compétences, projets, parcours et CV.">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anas Ait Elasri · Technicien en infrastructure digitale, support IT et Help Desk">
+<meta name="twitter:description" content="Portfolio d’Anas Ait Elasri, technicien diplômé en infrastructure digitale (option cybersécurité), orienté support IT et Help Desk : compétences, projets, parcours et CV.">
+<meta name="twitter:image" content="assets/img/og-image.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function () {
+  var d = document.documentElement;
+  try {
+    d.classList.add('js');
+    var pref = localStorage.getItem('anas-theme') || 'auto';
+    var light = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    var theme = pref === 'auto' ? (light ? 'light' : 'dark') : pref;
+    if (theme !== 'dark' && theme !== 'light') { theme = 'dark'; pref = 'auto'; }
+    d.dataset.theme = theme;
+    d.dataset.themePref = pref;
+    d.style.colorScheme = theme;
+    if (localStorage.getItem('anas-motion') === 'reduce') { d.dataset.motion = 'reduce'; }
+  } catch (e) { d.dataset.theme = d.dataset.theme || 'dark'; }
+})();
+</script>
 </head>
-
 <body>
-<a class="skip" href="#contenu">Aller au contenu</a>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="#haut">anas<span>@</span>portfolio</a>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="#apropos">À propos</a></li>
-        <li><a href="#competences">Compétences</a></li>
-        <li><a href="#projets">Projets</a></li>
-        <li><a href="#cours">Cours</a></li>
-        <li><a href="#parcours">Parcours</a></li>
-        <li><a href="#objectifs">Objectifs</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header" id="top">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" dir="ltr" aria-label="Anas Ait Elasri — accueil"><span class="logo-mark" aria-hidden="true">&gt;_</span><span class="logo-text">anas<span>@</span>portfolio<small>:~$</small></span></a>
+    <nav class="main-nav" aria-label="Navigation principale"><ul><li><a href="#apropos" data-nav-link>À propos</a></li><li><a href="#competences" data-nav-link>Compétences</a></li><li><a href="#projets" data-nav-link>Projets</a></li><li><a href="#cours" data-nav-link>Cours</a></li><li><a href="#parcours" data-nav-link>Parcours</a></li><li><a href="#objectifs" data-nav-link>Objectifs</a></li><li><a href="#contact" data-nav-link>Contact</a></li></ul></nav>
+    <div class="header-tools">
+      <div class="lang-switch desktop-only" role="group" aria-label="Langue"><a href="index.html" hreflang="fr" lang="fr" title="Français" aria-current="true">Français</a><a href="en/index.html" hreflang="en" lang="en" title="English">English</a><a href="ar/index.html" hreflang="ar" lang="ar" title="العربية">العربية</a></div>
+      <label class="theme-control">
+        <span class="theme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.2"/><path d="M12 3.8a8.2 8.2 0 0 0 0 16.4z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="sr">Thème</span>
+        <select data-theme-select aria-label="Thème"><option value="auto">Auto</option><option value="dark">Cyber</option><option value="light">Clair</option></select>
+      </label>
+      <button class="terminal-trigger desktop-only" type="button" data-terminal-open aria-label="Ouvrir le terminal" title="Ouvrir le terminal"><span aria-hidden="true">&gt;_</span></button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Ouvrir le menu" data-label-open="Ouvrir le menu" data-label-close="Fermer le menu" data-menu-toggle>
+        <svg class="icon menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobile-panel" data-mobile-panel>
+    <nav aria-label="Navigation mobile"><ul class="mobile-nav"><li><a href="#apropos" data-mobile-link>À propos</a></li><li><a href="#competences" data-mobile-link>Compétences</a></li><li><a href="#projets" data-mobile-link>Projets</a></li><li><a href="#cours" data-mobile-link>Cours</a></li><li><a href="#parcours" data-mobile-link>Parcours</a></li><li><a href="#objectifs" data-mobile-link>Objectifs</a></li><li><a href="#contact" data-mobile-link>Contact</a></li></ul></nav>
+    <div class="mobile-panel-tools">
+      <div class="lang-switch" role="group" aria-label="Langue"><a href="index.html" hreflang="fr" lang="fr" title="Français" aria-current="true">Français</a><a href="en/index.html" hreflang="en" lang="en" title="English">English</a><a href="ar/index.html" hreflang="ar" lang="ar" title="العربية">العربية</a></div>
+      <button class="btn btn-ghost btn-sm" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span>Ouvrir le terminal</button>
+    </div>
   </div>
 </header>
-
 <main id="contenu">
-
-  <!-- ===== EN-TÊTE ===== -->
-  <div class="hero" id="haut">
-    <div class="wrap">
-      <div>
-        <h1>Anas Ait Elasri</h1>
-        <p class="role">Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé 2027</p>
-        <p class="lead">Technicien diplômé en infrastructure digitale, je vise le support IT et le Help Desk. J’aime chercher la cause d’une panne étape par étape, puis l’expliquer simplement à la personne qui en a besoin.</p>
-        <div class="actions">
-          <a class="btn plein" href="CV_Anas_AitElasri.pdf" download>Télécharger mon CV</a>
-          <a class="btn" href="#contact">Me contacter</a>
-        </div>
+<section class="hero" aria-label="Présentation">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="prompt-line" dir="ltr"><span class="prompt-user">anas@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span><span class="prompt-cmd">whoami</span></p>
+      <h1 dir="auto">Anas <span>Ait Elasri</span></h1>
+      <p class="role">Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé 2027</p>
+      <p class="lead">Technicien diplômé en infrastructure digitale, je vise le support IT et le Help Desk. J’aime chercher la cause d’une panne étape par étape, puis l’expliquer simplement à la personne qui en a besoin.</p>
+      <ul class="status-chips" aria-label="Présentation"><li class="chip chip--live">Objectif : support IT / Help Desk</li><li class="chip">Diplômé 2027</li><li class="chip">Mobile : Kénitra, Rabat, Casablanca</li></ul>
+      <div class="actions hero-actions">
+        <a class="btn btn-primary" href="CV_Anas_Ait_Elasri.pdf" download><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><span>Télécharger mon CV</span><span class="btn-tag">PDF · français</span></a>
+        <a class="btn btn-ghost" href="#contact"><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span>Me contacter</span></a>
+        <button class="btn btn-ghost" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span><span>Ouvrir le terminal</span></button>
       </div>
-
-      <div class="methode" aria-label="Ma méthode de dépannage en 4 étapes">
-        <div class="methode-bar">ma méthode de dépannage, en 4 étapes</div>
-        <ol id="etapes">
-          <li>
-            <span class="num" aria-hidden="true">1</span>
-            <div><h3>Détecter</h3><p>Je comprends le problème avec l’utilisateur : que voit-il, depuis quand, qu’est-ce qui a changé ?</p></div>
-          </li>
-          <li>
-            <span class="num" aria-hidden="true">2</span>
-            <div><h3>Diagnostiquer</h3><p>Je teste étape par étape, du plus simple au plus précis : branchements, réseau, configuration.</p></div>
-          </li>
-          <li>
-            <span class="num" aria-hidden="true">3</span>
-            <div><h3>Corriger</h3><p>J’applique la solution, puis je vérifie que tout fonctionne vraiment.</p></div>
-          </li>
-          <li>
-            <span class="num" aria-hidden="true">4</span>
-            <div><h3>Documenter</h3><p>J’écris le problème et la solution dans un ticket (pratique sur Jira), pour que l’équipe retrouve la réponse.</p></div>
-          </li>
-        </ol>
-        <p class="methode-note">En cybersécurité, on suit la même logique face à une attaque : détecter, analyser, corriger, rendre compte.</p>
+    </div>
+    <aside class="console" aria-label="Ma méthode de dépannage en 4 étapes" data-console>
+      <div class="panel-bar console-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="panel-title" dir="auto">support_console — méthode de dépannage</span>
+        <span class="console-tag">4 étapes</span>
+      </div>
+      <ol class="steps" data-steps><li><span class="step-num" aria-hidden="true">01</span><div class="step-copy"><h3>Détecter</h3><p>Je comprends le problème avec l’utilisateur : que voit-il, depuis quand, qu’est-ce qui a changé ?</p></div></li><li><span class="step-num" aria-hidden="true">02</span><div class="step-copy"><h3>Diagnostiquer</h3><p>Je teste étape par étape, du plus simple au plus précis : branchements, réseau, configuration.</p></div></li><li><span class="step-num" aria-hidden="true">03</span><div class="step-copy"><h3>Corriger</h3><p>J’applique la solution, puis je vérifie que tout fonctionne vraiment.</p></div></li><li><span class="step-num" aria-hidden="true">04</span><div class="step-copy"><h3>Documenter</h3><p>J’écris le problème et la solution dans un ticket (pratique sur Jira), pour que l’équipe retrouve la réponse.</p></div></li></ol>
+      <p class="console-foot"><span class="console-foot-prompt" aria-hidden="true">$</span><span>En cybersécurité, on suit la même logique face à une attaque : détecter, analyser, corriger, rendre compte.</span></p>
+    </aside>
+  </div>
+  <div class="container">
+    <div class="snapshot" aria-label="En bref"><div class="snapshot-item"><strong>Stage</strong><span>Support technique · août 2026</span></div><div class="snapshot-item"><strong>4</strong><span>projets documentés</span></div><div class="snapshot-item"><strong>3/6</strong><span>cours Google IT Support terminés</span></div></div>
+  </div>
+</section>
+<section class="section" id="apropos" aria-labelledby="apropos-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">01 / profil</p><h2 id="apropos-title">À propos</h2></header>
+    <div class="section-body about-body">
+      <div class="about-copy" data-reveal><p>Je suis diplômé de la formation d’Infrastructure Digitale, option Cybersécurité, du CMC Tamansourt à Marrakech (2027). Elle couvre le support, les réseaux, les systèmes et la cybersécurité.</p><p>Pendant ma formation, j’ai pratiqué : un stage d’un mois en dépannage de postes et d’imprimantes, des travaux pratiques réseau, et des projets personnels d’automatisation en Python.</p><p>Je cherche un poste de technicien support IT / Help Desk, où je peux apprendre sur le terrain et aider les utilisateurs au quotidien. Je suis mobile sur Kénitra, Rabat et Casablanca.</p></div>
+      <div class="panel profile-panel" data-reveal>
+        <div class="panel-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="panel-title" dir="ltr">system.profile</span></div>
+        <dl class="profile-list"><div class="profile-row"><dt>Localisation</dt><dd>Marrakech, Maroc</dd></div><div class="profile-row"><dt>Mobilité</dt><dd>Kénitra, Rabat, Casablanca</dd></div><div class="profile-row"><dt>Formation</dt><dd>Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité — diplômé 2027 (CMC Tamansourt, Marrakech)</dd></div><div class="profile-row"><dt>Objectif</dt><dd>Technicien support IT / Help Desk</dd></div></dl>
       </div>
     </div>
   </div>
-
-  <!-- ===== À PROPOS ===== -->
-  <section id="apropos">
-    <div class="wrap cols">
-      <h2>À propos</h2>
-      <div class="texte">
-        <p>Je suis diplômé de la formation d’Infrastructure Digitale, option Cybersécurité, du CMC Tamansourt à Marrakech (2027). Elle couvre le support, les réseaux, les systèmes et la cybersécurité.</p>
-        <p>Pendant ma formation, j’ai pratiqué : un stage d’un mois en dépannage de postes et d’imprimantes, des travaux pratiques réseau, et des projets personnels d’automatisation en Python.</p>
-        <p>Je cherche un poste de technicien support IT / Help Desk, où je peux apprendre sur le terrain et aider les utilisateurs au quotidien. Je suis mobile sur Kénitra, Rabat et Casablanca.</p>
+</section>
+<section class="section" id="competences" aria-labelledby="competences-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">02 / compétences</p><h2 id="competences-title">Compétences</h2><p class="section-intro">Ce que je sais faire aujourd’hui, distingué selon que je l’ai pratiqué ou seulement vu en cours.</p></header>
+    <div class="section-body">
+      <div class="legend" role="group" aria-label="Niveau de pratique" data-reveal><span class="legend-p">Pratiqué en TP, en stage ou en projet</span><span class="legend-n">Notions vues en cours</span></div>
+      <div class="skill-grid"><article class="skill-card" data-reveal style="--delay:0ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>Support</h3></div><ul class="skill-list"><li class="p">Installation de Windows 10/11</li><li class="p">Clés bootables (Rufus)</li><li class="p">Clonage de disques (Rescuezilla)</li><li class="p">Dépannage de postes et d’imprimantes</li><li class="p">Ticketing (Jira)</li></ul></article><article class="skill-card" data-reveal style="--delay:60ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M12 7.4V12M12 12l-5.5 5.4M12 12l5.5 5.4"/></svg></span><h3>Réseau</h3></div><ul class="skill-list"><li class="p">Adressage IP et subnetting</li><li class="p">DHCP et DNS</li><li class="p">Packet Tracer</li><li class="p">Wireshark</li><li class="p">Nmap</li><li class="n">VLAN et routage inter-VLAN</li></ul></article><article class="skill-card" data-reveal style="--delay:120ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></span><h3>Systèmes et données</h3></div><ul class="skill-list"><li class="p">Linux (Mint, Ubuntu, Kali)</li><li class="p">VMware</li><li class="n">SQL</li></ul></article><article class="skill-card" data-reveal style="--delay:180ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3.2"/><path d="M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h3>Automatisation</h3></div><ul class="skill-list"><li class="p">Python</li><li class="p">API (Gemini, OpenRouter)</li><li class="p">n8n</li><li class="p">ffmpeg</li><li class="n">Docker</li></ul></article></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="projets" aria-labelledby="projets-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">03 / preuves</p><h2 id="projets-title">Projets</h2><p class="section-intro">Un cas réel, deux travaux pratiques réseau et un projet personnel d’automatisation — présentés comme des dossiers techniques.</p></header>
+    <div class="section-body">
+      <div class="filter-bar" data-filters hidden>
+        <div class="filters" role="group" aria-label="Filtrer les projets par domaine"><button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Tous</button><button class="filter-btn" type="button" data-filter="support" aria-pressed="false">Support</button><button class="filter-btn" type="button" data-filter="network" aria-pressed="false">Réseau</button><button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automatisation</button></div>
+        <p class="filter-count" id="project-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="projects-grid" data-projects><article class="project-card project-card--featured" id="projet-1" data-category="support" data-reveal><div class="ticket-bar"><span class="ticket-id">INC-2026-001</span><span class="ticket-status">Résolu</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">Fiche d’incident · stage, août 2026</span></div><div class="project-body"><p class="project-cat">Support</p><h3 class="project-title" tabindex="-1">Un poste sans accès à Internet</h3><p class="project-summary">Un cas réel traité pendant mon stage, rédigé comme un ticket de support : le problème, le diagnostic, la cause et la solution.</p><details class="ticket-details"><summary>Lire la fiche</summary><dl><div><dt>Problème</dt><dd>Un client signale qu’un poste de travail n’accède pas à Internet.</dd></div><div><dt>Diagnostic</dt><dd>Le routeur et la connexion du fournisseur d’accès fonctionnent, donc je cherche du côté du poste. Le test de connectivité entre le poste et le routeur échoue. La carte réseau ne montre aucun défaut. Dans les paramètres TCP/IPv4, l’adresse IP a été saisie à la main.</dd></div><div><dt>Cause</dt><dd>Une adresse IP fixe qui ne convient pas au réseau, ou qui entre en conflit avec un autre appareil.</dd></div><div><dt>Solution</dt><dd>Passage en obtention automatique de l’adresse, donc par DHCP. La connexion revient.</dd></div><div><dt>Bonne pratique</dt><dd>Laisser le DHCP attribuer les adresses des postes. Réserver les adresses fixes aux équipements qui en ont besoin, comme une imprimante, et les noter.</dd></div></dl></details><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article><article class="project-card" id="projet-2" data-category="network" data-reveal><div class="ticket-bar"><span class="ticket-id">TP-001</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">Travaux pratiques · CMC Tamansourt</span></div><figure class="project-media"><div class="media-frame"><img src="assets/img/packet-tracer.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Topologie Packet Tracer avec les VLAN ADMIN, PRD et GUEST, le routeur R1 et les serveurs DHCP et DNS"></div><figcaption>Topologie du TP : VLAN ADMIN, PRD et GUEST, routeur R1, services DHCP et DNS.</figcaption></figure><div class="project-body"><p class="project-cat">Réseau</p><h3 class="project-title" tabindex="-1">Réseau d’entreprise sur Packet Tracer</h3><p class="project-summary">Conception et dépannage d’une topologie avec des VLAN, du routage inter-VLAN, un service DHCP et un service DNS.</p><ul class="tag-list"><li>Packet Tracer</li><li>VLAN</li><li>DHCP</li><li>DNS</li></ul><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article><article class="project-card" id="projet-3" data-category="network" data-reveal><div class="ticket-bar"><span class="ticket-id">TP-002</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">Travaux pratiques · CMC Tamansourt</span></div><figure class="project-media"><div class="media-frame"><img src="assets/img/wireshark.webp" width="589" height="460" loading="lazy" decoding="async" alt="Capture de paquets dans Wireshark"></div><figcaption>Capture du TP.</figcaption></figure><div class="project-body"><p class="project-cat">Réseau</p><h3 class="project-title" tabindex="-1">Analyse du trafic entre un routeur et un client</h3><p class="project-summary">Capture et lecture de paquets avec Wireshark, depuis Kali Linux dans une machine virtuelle VMware, pour voir ce qui circule entre un poste et le routeur.</p><ul class="tag-list"><li>Wireshark</li><li>Kali Linux</li><li>VMware</li></ul><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article><article class="project-card" id="projet-4" data-category="automation" data-reveal><div class="ticket-bar"><span class="ticket-id">AUTO-001</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">Projet personnel · automatisation</span></div><figure class="project-media"><div class="media-frame"><img src="assets/img/automatisation.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Schéma du script : vidéo, extraction audio, transcription Whisper, analyse par LLM et rapport JSON/Markdown"></div><figcaption>Schéma du pipeline d’analyse.</figcaption></figure><div class="project-body"><p class="project-cat">Automatisation</p><h3 class="project-title" tabindex="-1">Analyse automatique d’une vidéo longue</h3><p class="project-summary">Un script Python qui prend une vidéo de 10 à 15 minutes, extrait l’audio avec ffmpeg, le transcrit avec Groq Whisper, puis fait analyser le texte par un modèle de langage (OpenRouter, avec Groq en secours). Il produit un rapport JSON et Markdown qui repère, avec leurs horodatages, les passages adaptés à des clips courts.</p><ol class="pipeline"><li>Vidéo d’entrée (10–15 min)</li><li>Extraction audio — ffmpeg</li><li>Transcription — Groq Whisper</li><li>Analyse — OpenRouter, Groq en secours</li><li>Rapport JSON + Markdown</li></ol><ul class="tag-list"><li>Python</li><li>ffmpeg</li><li>API</li><li>JSON</li></ul><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="cours" aria-labelledby="cours-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">04 / cours</p><h2 id="cours-title">Cours</h2><p class="section-intro">Les modules de ma formation, avec ce que chacun couvre.</p></header>
+    <div class="section-body">
+      <div class="course-grid"><article class="course-card" data-reveal style="--delay:0ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M12 7.4V12M12 12l-5.5 5.4M12 12l5.5 5.4"/></svg></span><h3>Systèmes et réseaux</h3></div><dl class="module-list"><div class="module"><dt>Fonctionnement d’un système d’exploitation</dt><dd>Les différents systèmes d’exploitation, leur rôle et leur fonctionnement.</dd></div><div class="module"><dt>Concevoir un réseau informatique</dt><dd>Les topologies réseau et leur configuration sous Packet Tracer.</dd></div><div class="module"><dt>Gérer une infrastructure virtualisée</dt><dd>Les types d’hyperviseurs et les solutions de virtualisation.</dd></div></dl></article><article class="course-card" data-reveal style="--delay:70ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3.2"/><path d="M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h3>Automatisation et données</h3></div><dl class="module-list"><div class="module"><dt>Automatisation des tâches d’administration</dt><dd>Des scripts Python pour automatiser des tâches d’administration.</dd></div><div class="module"><dt>Les enjeux d’un système d’information</dt><dd>Les étapes d’un système d’information et les bases de données avec SQL.</dd></div></dl></article><article class="course-card" data-reveal style="--delay:140ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.4-2.9 8.2-7 10-4.1-1.8-7-5.6-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>Cybersécurité</h3></div><dl class="module-list"><div class="module"><dt>Sécuriser un système d’information</dt><dd>Disponibilité, intégrité et confidentialité, et le triple A : authentification, autorisation, traçabilité. Module de spécialité de 2ᵉ année.</dd></div><div class="module"><dt>Méthodologies des tests d’intrusion</dt><dd>Les étapes d’un test d’intrusion dans un cadre légal, de la réunion avec le client au rapport, avec l’OSINT et les outils.</dd></div><div class="module"><dt>Attaques et incidents de cybersécurité</dt><dd>Les types d’attaques et la gestion des incidents.</dd></div><div class="module"><dt>Méthodes d’investigation numérique</dt><dd>Les méthodes pour enquêter après un incident.</dd></div></dl></article></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="parcours" aria-labelledby="parcours-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">05 / parcours</p><h2 id="parcours-title">Parcours</h2></header>
+    <div class="section-body">
+      <div class="timeline-phases"><div class="timeline-phase timeline-phase--past"><h3 class="phase-label">Passé</h3><ol class="timeline"><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2003</span></div><h3>Naissance</h3></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">Vers 2010</span></div><h3>Début de l’école primaire</h3></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2023</span></div><h3>Baccalauréat scientifique, spécialité Physique</h3><p>Mention Bien.</p></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2023 – 2025</span></div><h3>DEUST MIPC</h3><p>Deux années à la Faculté des Sciences et Techniques.</p></li></ol></div><div class="timeline-phase timeline-phase--present"><h3 class="phase-label">Présent</h3><ol class="timeline"><li class="timeline-item is-current" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2025 – 2027</span><span class="badge badge--current">Diplômé 2027</span></div><h3>Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé</h3><p>CMC Tamansourt, Marrakech.</p></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">Août 2026</span><span class="badge badge--done">Terminé</span></div><h3>Stage d’un mois en support technique</h3><p>Point de vente de matériel électronique, Marrakech. Diagnostic et réparation d’imprimantes, installation de systèmes d’exploitation, dépannage de postes de travail.</p></li><li class="timeline-item is-current" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2026</span><span class="badge badge--current">En cours</span></div><h3>Projets personnels et auto-formation</h3><p>Scripts Python et workflows n8n, cours en ligne (Google IT Support), pratique sur TryHackMe.</p></li></ol></div><div class="timeline-phase timeline-phase--future"><h3 class="phase-label">Futur</h3><ol class="timeline"><li class="timeline-item is-future" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">Premier objectif</span><span class="badge badge--future">À venir</span></div><h3>Un poste de technicien support IT / Help Desk</h3><p>Pour comprendre comment fonctionne un vrai système d’information, avant de le sécuriser.</p></li><li class="timeline-item is-future" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">Ensuite</span><span class="badge badge--future">À venir</span></div><h3>Une licence professionnelle</h3><p>Pour continuer mes études tout en travaillant.</p></li><li class="timeline-item is-future" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">À long terme</span><span class="badge badge--future">À venir</span></div><h3>Un poste d’investigation en cybersécurité</h3><p>Analyse d’incidents et renseignement sur les menaces, au service de mon pays.</p></li></ol></div></div>
+      <div class="path-grid">
+        <section class="panel" aria-labelledby="certs-title" data-reveal>
+          <h3 class="panel-heading" id="certs-title">Certifications et cours en ligne</h3>
+          <ul class="cert-list"><li><div class="cert-head"><span class="cert-title" dir="auto">Google IT Support Professional Certificate (Coursera)</span><span class="badge badge--current">En cours</span></div><span class="cert-meta">3 cours terminés sur 6, la suite est en cours</span><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="3" aria-label="Google IT Support Professional Certificate (Coursera) — 3 cours terminés sur 6, la suite est en cours"><span style="width:50.0%"></span></div></li><li><div class="cert-head"><span class="cert-title" dir="auto">Cisco Networking Academy (NetAcad), suivi sur Coursera</span><span class="badge badge--done">Terminé</span></div></li><li><div class="cert-head"><span class="cert-title" dir="auto">Introduction to Cybersecurity Fundamentals (Coursera)</span><span class="badge badge--done">Terminé</span></div></li></ul>
+        </section>
+        <section class="panel" aria-labelledby="langs-title" data-reveal style="--delay:80ms">
+          <h3 class="panel-heading" id="langs-title">Langues</h3>
+          <ul class="lang-list"><li><span class="lang-name">Arabe</span><span class="lang-right"><span class="lang-level">Langue maternelle</span><span class="lang-code" dir="ltr">Natif</span></span></li><li><span class="lang-name">Français</span><span class="lang-right"><span class="lang-level">Niveau A2</span><span class="lang-code" dir="ltr">A2</span></span></li><li><span class="lang-name">Anglais</span><span class="lang-right"><span class="lang-level">Niveau A2</span><span class="lang-code" dir="ltr">A2</span></span></li></ul>
+        </section>
       </div>
     </div>
-  </section>
-
-  <!-- ===== COMPÉTENCES ===== -->
-  <section id="competences">
-    <div class="wrap">
-      <h2>Compétences</h2>
-      <div class="legende">
-        <span class="p">Pratiqué en TP, en stage ou en projet</span>
-        <span>Notions vues en cours</span>
+  </div>
+</section>
+<section class="section" id="objectifs" aria-labelledby="objectifs-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">06 / objectifs</p><h2 id="objectifs-title">Objectifs et plan d’action</h2></header>
+    <div class="section-body goals-body">
+      <div class="goal-block" data-reveal>
+        <h3 class="goal-subtitle">Analyse SWOT</h3>
+        <p class="goal-intro">Où j’en suis aujourd’hui, avec mes points forts et ce que je dois améliorer.</p>
+        <div class="swot-grid"><article class="swot-card swot-card--strengths" data-code="S"><div class="swot-head"><h4>Forces</h4><span class="swot-sub">Ce qui vient de moi</span></div><ul><li>Je me forme seul : TryHackMe, tutoriels, projets Python et n8n.</li><li>Je dépanne avec méthode, étape par étape (stage et TP).</li><li>Des bases solides en réseau et en systèmes.</li></ul></article><article class="swot-card swot-card--weaknesses" data-code="W"><div class="swot-head"><h4>Faiblesses</h4><span class="swot-sub">Ce que je travaille</span></div><ul><li>Mon niveau de langues (A2), que je veux améliorer.</li><li>La communication et la prise de parole en public.</li></ul></article><article class="swot-card swot-card--opportunities" data-code="O"><div class="swot-head"><h4>Opportunités</h4><span class="swot-sub">Ce qui vient de l’extérieur</span></div><ul><li>Une demande forte en support IT : beaucoup d’entreprises, de clients et de problèmes techniques au quotidien.</li><li>La digitalisation du Maroc (stratégie Maroc Digital 2030, data centers) crée des besoins en infrastructure et en sécurité.</li></ul></article><article class="swot-card swot-card--threats" data-code="T"><div class="swot-head"><h4>Menaces</h4><span class="swot-sub">Ce qui peut me freiner</span></div><ul><li>Le manque d’expérience en entreprise.</li><li>Des offres qui demandent un bon niveau de français.</li></ul></article></div>
       </div>
-
-      <div class="groupe">
-        <h3>Support</h3>
-        <ul class="liste">
-          <li class="p"><span class="sr">Pratiqué : </span>Installation de Windows 10/11</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Clés bootables (Rufus)</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Clonage de disques (Rescuezilla)</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Dépannage de postes et d’imprimantes</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Ticketing (Jira)</li>
-        </ul>
+      <div class="goal-block" data-reveal>
+        <h3 class="goal-subtitle">Objectif SMART</h3>
+        <p class="smart-statement">Décrocher un poste de technicien support IT / Help Desk au Maroc dans les 6 mois suivant mon diplôme.</p>
+        <dl class="smart-list"><div class="smart-row"><dt>Spécifique</dt><dd>Un poste de technicien support IT / Help Desk, dans une entreprise au Maroc.</dd></div><div class="smart-row"><dt>Mesurable</dt><dd>5 candidatures ciblées par mois, suivies dans un tableau, jusqu’à obtenir au moins une offre.</dd></div><div class="smart-row"><dt>Atteignable</dt><dd>J’ai déjà un stage de dépannage, des bases en réseau et en systèmes, un début de certificat Google IT Support et ce portfolio.</dd></div><div class="smart-row"><dt>Réaliste</dt><dd>Le support IT m’apprend comment fonctionne un vrai système, ce qu’il faut connaître pour le sécuriser ensuite.</dd></div><div class="smart-row"><dt>Temporel</dt><dd>Dans les 6 mois après mon diplôme de 2027.</dd></div></dl>
+        <p class="smart-vision">Après un premier poste, je continue mes études en licence professionnelle. À long terme, je me vois dans un poste d’investigation en cybersécurité, pour mettre mes compétences au service de mon pays, dans le cadre de la stratégie Maroc Digital 2030 et du développement des data centers.</p>
       </div>
-      <div class="groupe">
-        <h3>Réseau</h3>
-        <ul class="liste">
-          <li class="p"><span class="sr">Pratiqué : </span>Adressage IP et subnetting</li>
-          <li class="p"><span class="sr">Pratiqué : </span>DHCP et DNS</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Packet Tracer</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Wireshark</li>
-          <li class="p"><span class="sr">Pratiqué : </span>Nmap</li>
-          <li><span class="sr">Notions : </span>VLAN et routage inter-VLAN</li>
-        </ul>
-      </div>
-      <div class="groupe">
-        <h3>Systèmes et données</h3>
-        <ul class="liste">
-          <li class="p"><span class="sr">Pratiqué : </span>Linux (Mint, Ubuntu, Kali)</li>
-          <li class="p"><span class="sr">Pratiqué : </span>VMware</li>
-          <li><span class="sr">Notions : </span>SQL</li>
-        </ul>
-      </div>
-      <div class="groupe">
-        <h3>Automatisation</h3>
-        <ul class="liste">
-          <li class="p"><span class="sr">Pratiqué : </span>Python</li>
-          <li class="p"><span class="sr">Pratiqué : </span>API (Gemini, OpenRouter)</li>
-          <li class="p"><span class="sr">Pratiqué : </span>n8n</li>
-          <li class="p"><span class="sr">Pratiqué : </span>ffmpeg</li>
-          <li><span class="sr">Notions : </span>Docker</li>
-        </ul>
+      <div class="goal-block" data-reveal>
+        <h3 class="goal-subtitle">Plan d’action</h3>
+        <p class="goal-intro">Les actions concrètes pour atteindre cet objectif, avec un résultat à vérifier pour chacune.</p>
+        <ol class="plan-list"><li class="plan-step"><span class="plan-num" aria-hidden="true">01</span><div class="plan-main"><h4>Terminer le certificat Google IT Support</h4><p>Il me reste 3 cours sur 6.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">Quand</span><span class="plan-value">Mois 1 à 3</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">Résultat attendu</span><span class="plan-value">Les 6 cours validés et le certificat obtenu</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">02</span><div class="plan-main"><h4>Passer de A2 à B1 en langues</h4><p>30 minutes par jour de français et d’anglais.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">Quand</span><span class="plan-value">Mois 1 à 6, un test tous les 2 mois</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">Résultat attendu</span><span class="plan-value">Niveau B1 au test du mois 6</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">03</span><div class="plan-main"><h4>M’entraîner à parler en public</h4><p>Présenter un projet en 5 minutes devant la classe ou en vidéo.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">Quand</span><span class="plan-value">Une fois par mois</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">Résultat attendu</span><span class="plan-value">6 présentations et un retour d’un formateur</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">04</span><div class="plan-main"><h4>Pratiquer le support IT</h4><p>Créer des tickets dans Jira et écrire des fiches d’incident pour le portfolio.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">Quand</span><span class="plan-value">Toutes les semaines</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">Résultat attendu</span><span class="plan-value">2 nouvelles fiches d’incident par mois</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">05</span><div class="plan-main"><h4>Candidater</h4><p>Postuler à des offres ciblées, avec un CV et une lettre adaptés. Relancer après 7 à 10 jours.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">Quand</span><span class="plan-value">Dès le mois 1</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">Résultat attendu</span><span class="plan-value">5 candidatures par mois, au moins 3 entretiens et une offre en 6 mois</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">06</span><div class="plan-main"><h4>Préparer la licence professionnelle</h4><p>Choisir la formation et déposer mon dossier.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">Quand</span><span class="plan-value">Après environ 1 an d’expérience</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">Résultat attendu</span><span class="plan-value">Un dossier déposé</span></div></li></ol>
       </div>
     </div>
-  </section>
-
-  <!-- ===== PROJETS ===== -->
-  <section id="projets">
-    <div class="wrap">
-      <h2>Projets</h2>
-
-      <article class="projet">
-        <div>
-          <p class="type">Fiche d’incident · stage, août 2026</p>
-          <h3>Un poste sans accès à internet</h3>
-          <p>Un cas réel traité pendant mon stage, rédigé comme un ticket de support : le problème, le diagnostic, la cause et la solution.</p>
-          <details class="fiche">
-            <summary>Lire la fiche</summary>
-            <dl>
-              <dt>Problème</dt>
-              <dd>Un client signale qu’un poste de travail n’accède pas à internet.</dd>
-              <dt>Diagnostic</dt>
-              <dd>Le routeur et la connexion du fournisseur d’accès fonctionnent, donc je cherche du côté du poste. Le test de connectivité entre le poste et le routeur échoue. La carte réseau ne montre aucun défaut. Dans les paramètres TCP/IPv4, l’adresse IP a été saisie à la main.</dd>
-              <dt>Cause</dt>
-              <dd>Une adresse IP fixe qui ne convient pas au réseau, ou qui entre en conflit avec un autre appareil.</dd>
-              <dt>Solution</dt>
-              <dd>Passage en obtention automatique de l’adresse, donc par DHCP. La connexion revient.</dd>
-              <dt>Bonne pratique</dt>
-              <dd>Laisser le DHCP attribuer les adresses des postes. Réserver les adresses fixes aux équipements qui en ont besoin, comme une imprimante, et les noter.</dd>
-            </dl>
-          </details>
-        </div>
-      </article>
-
-      <article class="projet">
-        <div>
-          <p class="type">Travaux pratiques · CMC Tamansourt</p>
-          <h3>Réseau d’entreprise sur Packet Tracer</h3>
-          <p>Conception et dépannage d’une topologie avec des VLAN, du routage inter-VLAN, un service DHCP et un service DNS.</p>
-          <ul class="outils"><li>Packet Tracer</li><li>VLAN</li><li>DHCP</li><li>DNS</li></ul>
-          <a class="projet-lien" href="#" hidden>Voir le fichier du projet</a>
-        </div>
-        <figure>
-          <img src="images/packet-tracer.png" alt="Topologie réseau réalisée sur Packet Tracer" loading="lazy" onerror="this.closest('figure').hidden=true">
-          <figcaption>Topologie du TP</figcaption>
-        </figure>
-      </article>
-
-      <article class="projet">
-        <div>
-          <p class="type">Travaux pratiques · CMC Tamansourt</p>
-          <h3>Analyse du trafic entre un routeur et un client</h3>
-          <p>Capture et lecture de paquets avec Wireshark, depuis Kali Linux dans une machine virtuelle VMware, pour voir ce qui circule entre un poste et le routeur.</p>
-          <ul class="outils"><li>Wireshark</li><li>Kali Linux</li><li>VMware</li></ul>
-          <a class="projet-lien" href="#" hidden>Voir les notes du TP</a>
-        </div>
-        <figure>
-          <img src="images/wireshark.png" alt="Capture de paquets dans Wireshark" loading="lazy" onerror="this.closest('figure').hidden=true">
-          <figcaption>Capture du TP</figcaption>
-        </figure>
-      </article>
-
-      <article class="projet">
-        <div>
-          <p class="type">Projet personnel · automatisation</p>
-          <h3>Analyse automatique d’une vidéo longue</h3>
-          <p>Un script Python qui prend une vidéo de 10 à 15 minutes, extrait l’audio avec ffmpeg, le transcrit avec Groq Whisper, puis fait analyser le texte par un modèle de langage (OpenRouter, avec Groq en secours). Il produit un rapport JSON et Markdown qui repère, avec leurs horodatages, les passages adaptés à des clips courts.</p>
-          <ul class="outils"><li>Python</li><li>ffmpeg</li><li>API</li><li>JSON</li></ul>
-          <a class="projet-lien" href="#" hidden>Voir le code sur GitHub</a>
-        </div>
-        <figure>
-          <img src="images/automatisation.png" alt="Rapport généré par le script d’analyse vidéo" loading="lazy" onerror="this.closest('figure').hidden=true">
-          <figcaption>Extrait du rapport généré</figcaption>
-        </figure>
-      </article>
-    </div>
-  </section>
-
-  <!-- ===== COURS ===== -->
-  <section id="cours">
-    <div class="wrap">
-      <h2>Cours</h2>
-      <p class="intro">Les modules de ma formation, avec ce que chacun couvre.</p>
-      <div class="modules">
-        <div>
-          <h3>Systèmes et réseaux</h3>
-          <dl>
-            <div><dt>Fonctionnement d’un système d’exploitation</dt><dd>Les différents systèmes d’exploitation, leur rôle et leur fonctionnement.</dd></div>
-            <div><dt>Concevoir un réseau informatique</dt><dd>Les topologies réseau et leur configuration sous Packet Tracer.</dd></div>
-            <div><dt>Gérer une infrastructure virtualisée</dt><dd>Les types d’hyperviseurs et les solutions de virtualisation.</dd></div>
-          </dl>
-        </div>
-        <div>
-          <h3>Automatisation et données</h3>
-          <dl>
-            <div><dt>Automatisation des tâches d’administration</dt><dd>Des scripts Python pour automatiser des tâches d’administration.</dd></div>
-            <div><dt>Les enjeux d’un système d’information</dt><dd>Les étapes d’un système d’information et les bases de données avec SQL.</dd></div>
-          </dl>
-        </div>
-        <div>
-          <h3>Cybersécurité</h3>
-          <dl>
-            <div><dt>Sécuriser un système d’information</dt><dd>Disponibilité, intégrité et confidentialité, et le triple A : authentification, autorisation, traçabilité. Module de spécialité de 2<sup>e</sup> année.</dd></div>
-            <div><dt>Méthodologies des tests d’intrusion</dt><dd>Les étapes d’un test d’intrusion dans un cadre légal, de la réunion avec le client au rapport, avec l’OSINT et les outils.</dd></div>
-            <div><dt>Attaques et incidents de cybersécurité</dt><dd>Les types d’attaques et la gestion des incidents.</dd></div>
-            <div><dt>Méthodes d’investigation numérique</dt><dd>Les méthodes pour enquêter après un incident.</dd></div>
-          </dl>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PARCOURS ===== -->
-  <section id="parcours">
-    <div class="wrap">
-      <h2>Parcours</h2>
-      <div class="frise-bloc">
-        <h3 class="phase">Passé</h3>
-        <ol class="frise">
-          <li>
-            <p class="date">2003</p>
-            <h3>Naissance</h3>
-          </li>
-          <li>
-            <p class="date">Vers 2010</p>
-            <h3>Début de l’école primaire</h3>
-          </li>
-          <li>
-            <p class="date">2023</p>
-            <h3>Baccalauréat scientifique, spécialité Physique</h3>
-            <p>Mention Bien.</p>
-          </li>
-          <li>
-            <p class="date">2023 – 2025</p>
-            <h3>DEUST MIPC</h3>
-            <p>Deux années à la Faculté des Sciences et Techniques.</p>
-          </li>
-        </ol>
-
-        <h3 class="phase">Présent</h3>
-        <ol class="frise">
-          <li class="cours">
-            <p class="date">2025 – 2027</p>
-            <h3>Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé</h3>
-            <p>CMC Tamansourt, Marrakech.</p>
-          </li>
-          <li>
-            <p class="date">Août 2026</p>
-            <h3>Stage d’un mois en support technique</h3>
-            <p>Point de vente de matériel électronique, Marrakech. Diagnostic et réparation d’imprimantes, installation de systèmes d’exploitation, dépannage de postes de travail.</p>
-          </li>
-          <li>
-            <p class="date">2026</p>
-            <h3>Projets personnels et auto-formation</h3>
-            <p>Scripts Python et workflows n8n, cours en ligne (Google IT Support), pratique sur TryHackMe.</p>
-          </li>
-        </ol>
-
-        <h3 class="phase">Futur</h3>
-        <ol class="frise">
-          <li>
-            <p class="date">Premier objectif</p>
-            <h3>Un poste de technicien support IT / Help Desk</h3>
-            <p>Pour comprendre comment fonctionne un vrai système d’information, avant de le sécuriser.</p>
-          </li>
-          <li>
-            <p class="date">Ensuite</p>
-            <h3>Une licence professionnelle</h3>
-            <p>Pour continuer mes études tout en travaillant.</p>
-          </li>
-          <li>
-            <p class="date">À long terme</p>
-            <h3>Un poste d’investigation en cybersécurité</h3>
-            <p>Analyse d’incidents et renseignement sur les menaces, au service de mon pays.</p>
-          </li>
-        </ol>
-      </div>
-
-      <div class="deux">
-        <div>
-          <h3>Certifications et cours en ligne</h3>
-          <ul class="petit">
-            <li>Google IT Support Professional Certificate (Coursera)<small>3 cours terminés sur 6, la suite est en cours</small></li>
-            <li>Cisco Networking Academy (NetAcad), suivi sur Coursera<small>Terminé</small></li>
-            <li>Introduction to Cybersecurity Fundamentals (Coursera)<small>Terminé</small></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Langues</h3>
-          <ul class="petit">
-            <li>Arabe<small>Langue maternelle</small></li>
-            <li>Français<small>A2</small></li>
-            <li>Anglais<small>A2</small></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== OBJECTIFS ===== -->
-  <section id="objectifs">
-    <div class="wrap">
-      <h2>Objectifs et plan d’action</h2>
-
-      <div class="sous">
-        <h3>Analyse SWOT</h3>
-        <p class="intro">Où j’en suis aujourd’hui, avec mes points forts et ce que je dois améliorer.</p>
-        <div class="swot">
-          <div>
-            <h4>Forces</h4><small>Ce qui vient de moi</small>
-            <ul>
-              <li>Je me forme seul : TryHackMe, tutoriels, projets Python et n8n.</li>
-              <li>Je dépanne avec méthode, étape par étape (stage et TP).</li>
-              <li>Des bases solides en réseau et en systèmes.</li>
-            </ul>
+  </div>
+</section>
+<section class="section contact-section" id="contact" aria-labelledby="contact-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">07 / contact</p><h2 id="contact-title">Contact</h2></header>
+    <div class="section-body">
+      <div class="contact-panel" data-reveal>
+        <div class="panel-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="panel-title" dir="ltr">contact.sh</span></div>
+        <div class="contact-inner">
+          <p class="prompt-line" dir="ltr"><span class="prompt-user">anas@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span><span class="prompt-cmd">mail -s &quot;Opportunité&quot; anasaitelasri@gmail.com</span></p>
+          <h3 class="contact-title">Un poste en support IT, un entretien ou une question ?</h3>
+          <p class="contact-lead">Pour un poste en support IT, un entretien ou une question sur mes projets, le plus simple est de m’écrire. Je suis mobile sur Kénitra, Rabat et Casablanca.</p>
+          <p class="email-label">Adresse e-mail</p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:anasaitelasri@gmail.com">anasaitelasri@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="anasaitelasri@gmail.com" data-copied="E-mail copié !" data-copy-error="Copie impossible. Sélectionnez l’adresse manuellement." aria-label="Copier l’e-mail — anasaitelasri@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span data-copy-label>Copier l’e-mail</span></button>
           </div>
-          <div>
-            <h4>Faiblesses</h4><small>Ce que je travaille</small>
-            <ul>
-              <li>Mon niveau de langues (A2), que je veux améliorer.</li>
-              <li>La communication et la prise de parole en public.</li>
-            </ul>
+          <p class="contact-status">Mobile : Kénitra, Rabat, Casablanca · Maroc</p>
+          <div class="actions contact-actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/anas-ait-elasri/" target="_blank" rel="noopener noreferrer"><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-2 2a5 5 0 0 0 7.1 7.1l1-1"/></svg></span><span>Mon profil LinkedIn</span><span class="btn-icon btn-icon-end"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg></span></a>
+            <a class="btn btn-ghost" href="CV_Anas_Ait_Elasri.pdf" download><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><span>Télécharger mon CV (PDF · français)</span></a>
+            <button class="btn btn-ghost" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span><span>Ouvrir le terminal</span></button>
           </div>
-          <div>
-            <h4>Opportunités</h4><small>Ce qui vient de l’extérieur</small>
-            <ul>
-              <li>Une demande forte en support IT : beaucoup d’entreprises, de clients et de problèmes techniques au quotidien.</li>
-              <li>La digitalisation du Maroc (stratégie Maroc Digital 2030, data centers) crée des besoins en infrastructure et en sécurité.</li>
-            </ul>
-          </div>
-          <div>
-            <h4>Menaces</h4><small>Ce qui peut me freiner</small>
-            <ul>
-              <li>Le manque d’expérience en entreprise.</li>
-              <li>Des offres qui demandent un bon niveau de francais.</li>
-            </ul>
-          </div>
+          <p class="sr" id="copy-status" role="status" aria-live="polite"></p>
         </div>
       </div>
-
-      <div class="sous">
-        <h3>Objectif SMART</h3>
-        <p class="objectif">Décrocher un poste de technicien support IT / Help Desk au Maroc dans les 6 mois suivant mon diplôme.</p>
-        <dl class="smart">
-          <div><dt>Spécifique</dt><dd>Un poste de technicien support IT / Help Desk, dans une entreprise au Maroc.</dd></div>
-          <div><dt>Mesurable</dt><dd>5 candidatures ciblées par mois, suivies dans un tableau, jusqu’à obtenir au moins une offre.</dd></div>
-          <div><dt>Atteignable</dt><dd>J’ai déjà un stage de dépannage, des bases en réseau et en systèmes, un début de certificat Google IT Support et ce portfolio.</dd></div>
-          <div><dt>Réaliste</dt><dd>Le support IT m’apprend comment fonctionne un vrai système, ce qu’il faut connaître pour le sécuriser ensuite.</dd></div>
-          <div><dt>Temporel</dt><dd>Dans les 6 mois après mon diplôme de 2027.</dd></div>
-        </dl>
-        <p class="vision">Après un premier poste, je continue mes études en licence professionnelle. À long terme, je me vois dans un poste d’investigation en cybersécurité, pour mettre mes compétences au service de mon pays, dans le cadre de la stratégie Maroc Digital 2030 et du développement des data centers.</p>
-      </div>
-
-      <div class="sous">
-        <h3>Plan d’action</h3>
-        <p class="intro">Les actions concrètes pour atteindre cet objectif, avec un résultat à vérifier pour chacune.</p>
-        <ol class="plan">
-          <li>
-            <span class="n">1</span>
-            <div><h4>Terminer le certificat Google IT Support</h4><p>Il me reste 3 cours sur 6.</p></div>
-            <div><span class="lib">Quand</span>Mois 1 à 3</div>
-            <div><span class="lib">Résultat attendu</span>Les 6 cours validés et le certificat obtenu</div>
-          </li>
-          <li>
-            <span class="n">2</span>
-            <div><h4>Passer de A2 à B1 en langues</h4><p>30 minutes par jour de français et d’anglais.</p></div>
-            <div><span class="lib">Quand</span>Mois 1 à 6, un test tous les 2 mois</div>
-            <div><span class="lib">Résultat attendu</span>Niveau B1 au test du mois 6</div>
-          </li>
-          <li>
-            <span class="n">3</span>
-            <div><h4>M’entraîner à parler en public</h4><p>Présenter un projet en 5 minutes devant la classe ou en vidéo.</p></div>
-            <div><span class="lib">Quand</span>Une fois par mois</div>
-            <div><span class="lib">Résultat attendu</span>6 présentations et un retour d’un formateur</div>
-          </li>
-          <li>
-            <span class="n">4</span>
-            <div><h4>Pratiquer le support IT</h4><p>Créer des tickets dans Jira et écrire des fiches d’incident pour le portfolio.</p></div>
-            <div><span class="lib">Quand</span>Toutes les semaines</div>
-            <div><span class="lib">Résultat attendu</span>2 nouvelles fiches d’incident par mois</div>
-          </li>
-          <li>
-            <span class="n">5</span>
-            <div><h4>Candidater</h4><p>Postuler à des offres ciblées, avec un CV et une lettre adaptés. Relancer après 7 à 10 jours.</p></div>
-            <div><span class="lib">Quand</span>Dès le mois 1</div>
-            <div><span class="lib">Résultat attendu</span>5 candidatures par mois, au moins 3 entretiens et une offre en 6 mois</div>
-          </li>
-          <li>
-            <span class="n">6</span>
-            <div><h4>Préparer la licence professionnelle</h4><p>Choisir la formation et déposer mon dossier.</p></div>
-            <div><span class="lib">Quand</span>Après environ 1 an d’expérience</div>
-            <div><span class="lib">Résultat attendu</span>Un dossier déposé</div>
-          </li>
-        </ol>
-      </div>
     </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <h2>Contact</h2>
-      <p>Pour un poste en support IT, un entretien ou une question sur mes projets, le plus simple est de m’écrire. Je suis mobile sur Kénitra, Rabat et Casablanca.</p>
-      <p><a class="grand" href="mailto:anasaitelasri@gmail.com">anasaitelasri@gmail.com</a></p>
-      <div class="actions">
-        <a class="btn" href="https://www.linkedin.com/in/anas-ait-elasri/" rel="noopener">Mon profil LinkedIn</a>
-        <a class="btn" href="CV_Anas_AitElasri.pdf" download>Télécharger mon CV</a>
-      </div>
-    </div>
-  </section>
+  </div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">© <span id="annee">2026</span> Anas Ait Elasri · Marrakech</div>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo--footer" href="index.html" dir="ltr" aria-label="Anas Ait Elasri — accueil"><span class="logo-mark" aria-hidden="true">&gt;_</span><span class="logo-text">anas<span>@</span>portfolio</span></a>
+      <p class="footer-copy">© 2026 Anas Ait Elasri · Marrakech. Tous droits réservés.</p>
+      <p class="footer-note">Site statique, sans cookies ni traqueurs.</p>
+    </div>
+    <div class="footer-settings">
+      <label class="motion-control">
+        <span class="motion-label">Animations</span>
+        <select data-motion-select aria-label="Préférence d’animation">
+          <option value="system">Système</option>
+          <option value="reduce">Réduites</option>
+        </select>
+      </label>
+    </div>
+  </div>
 </footer>
-
-<script>
-  // Année du pied de page
-  document.getElementById("annee").textContent = new Date().getFullYear();
-
-  // Les étapes s'affichent une à une, une seule fois (sauf si l'utilisateur réduit les animations).
-  (function () {
-    var lignes = Array.prototype.slice.call(document.querySelectorAll("#etapes > li"));
-    if (!lignes.length) return;
-    var reduit = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduit) return;
-    lignes.forEach(function (l) { l.classList.add("cache"); });
-    lignes.forEach(function (l, i) {
-      setTimeout(function () {
-        l.style.transition = "opacity .3s";
-        l.classList.remove("cache");
-        lignes.forEach(function (x) { x.classList.remove("on"); });
-        l.classList.add("on");
-        if (i === lignes.length - 1) setTimeout(function () { l.classList.remove("on"); }, 900);
-      }, 400 + i * 650);
-    });
-  })();
-</script>
+<button class="to-top" type="button" data-to-top aria-label="Retour en haut" title="Retour en haut"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<dialog class="terminal-modal" id="terminal" aria-labelledby="terminal-title" dir="ltr">
+  <div class="terminal-shell">
+    <div class="terminal-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="terminal-title" id="terminal-title">anas@portfolio — terminal</span><button class="terminal-close" type="button" data-terminal-close aria-label="Fermer le terminal" title="Fermer le terminal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="terminal-body">
+      <div class="terminal-output" id="terminal-output" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <form class="terminal-form" id="terminal-form" autocomplete="off" novalidate>
+        <label class="terminal-prompt" for="terminal-input" aria-hidden="true">anas@portfolio:~$</label>
+        <input id="terminal-input" name="command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" aria-label="Saisir une commande">
+      </form>
+    </div>
+  </div>
+</dialog>
+<script type="application/json" id="site-data">{"lang": "fr", "langPaths": {"fr": "index.html", "en": "en/index.html", "ar": "ar/index.html"}, "themeColors": {"dark": "#081018", "light": "#f4f0e6"}, "terminal": {"title": "anas@portfolio — terminal", "close": "Fermer le terminal", "input_label": "Saisir une commande", "welcome": ["Bienvenue dans le terminal de mon portfolio.", "Tapez help pour voir les commandes disponibles."], "help": [["help", "Afficher cette aide."], ["whoami", "Qui je suis, en une ligne."], ["status", "Diplôme, objectif et mobilité."], ["skills", "Compétences pratiquées et notions."], ["projects", "Lister les projets documentés."], ["open <1-4>", "Afficher un projet dans la page."], ["contact", "E-mail, LinkedIn et mobilité."], ["cv", "Ouvrir le CV en PDF."], ["theme dark|light|auto", "Changer de thème."], ["lang fr|en|ar", "Changer de langue."], ["clear", "Vider le terminal."], ["exit", "Fermer le terminal."]], "whoami": "Anas Ait Elasri — Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé 2027. Objectif : support IT et Help Desk.", "status": "Diplôme : Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité (diplômé 2027)\nObjectif : technicien support IT / Help Desk\nMobilité : Kénitra, Rabat, Casablanca", "skills": "Support : Windows 10/11, Rufus, Rescuezilla, dépannage postes et imprimantes, Jira\nRéseau : IP/subnetting, DHCP, DNS, Packet Tracer, Wireshark, Nmap\nSystèmes : Linux, VMware · notions SQL\nAutomatisation : Python, API, n8n, ffmpeg · notions Docker", "projects_intro": "Projets documentés — tapez open <numéro> pour les afficher :", "projects_list": ["1. [Support] Un poste sans accès à Internet", "2. [Réseau] Réseau d’entreprise sur Packet Tracer", "3. [Réseau] Analyse du trafic entre un routeur et un client", "4. [Automatisation] Analyse automatique d’une vidéo longue"], "open_usage": "Usage : open <1-4>", "open_invalid": "Projet introuvable. Choisissez un numéro entre 1 et 4.", "contact": ["E-mail : anasaitelasri@gmail.com", "LinkedIn : linkedin.com/in/anas-ait-elasri", "Mobilité : Kénitra, Rabat, Casablanca · Maroc"], "cv_open": "Ouverture du CV (PDF, français)…", "theme_usage": "Usage : theme dark | light | auto", "theme_set": "Thème appliqué : {value}.", "lang_usage": "Usage : lang fr | en | ar", "lang_set": "Chargement de la version {value}…", "not_found": "Commande inconnue : {cmd}. Tapez help pour la liste des commandes.", "exit_msg": "Fermeture du terminal…"}, "contactEmail": "anasaitelasri@gmail.com", "cvUrl": "CV_Anas_Ait_Elasri.pdf", "projectCounts": {"many": "{n} projets affichés", "one": "1 projet affiché"}}</script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
