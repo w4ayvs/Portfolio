@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أنس آيت العسري · تقني في البنية التحتية الرقمية، دعم تقنية المعلومات وHelp Desk</title>
+<meta name="description" content="الموقع الشخصي لأنس آيت العسري، تقني متخرج في البنية التحتية الرقمية (مسار الأمن السيبراني)، متوجّه إلى دعم تقنية المعلومات وHelp Desk: المهارات، المشاريع، المسار الدراسي والسيرة الذاتية.">
+<meta name="theme-color" content="#081018">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anas Ait Elasri">
+<meta property="og:title" content="أنس آيت العسري · تقني في البنية التحتية الرقمية، دعم تقنية المعلومات وHelp Desk">
+<meta property="og:description" content="الموقع الشخصي لأنس آيت العسري، تقني متخرج في البنية التحتية الرقمية (مسار الأمن السيبراني)، متوجّه إلى دعم تقنية المعلومات وHelp Desk: المهارات، المشاريع، المسار الدراسي والسيرة الذاتية.">
+<meta property="og:locale" content="ar_MA">
+<meta property="og:image" content="../assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أنس آيت العسري · تقني في البنية التحتية الرقمية، دعم تقنية المعلومات وHelp Desk">
+<meta name="twitter:description" content="الموقع الشخصي لأنس آيت العسري، تقني متخرج في البنية التحتية الرقمية (مسار الأمن السيبراني)، متوجّه إلى دعم تقنية المعلومات وHelp Desk: المهارات، المشاريع، المسار الدراسي والسيرة الذاتية.">
+<meta name="twitter:image" content="../assets/img/og-image.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script>
+(function () {
+  var d = document.documentElement;
+  try {
+    d.classList.add('js');
+    var pref = localStorage.getItem('anas-theme') || 'auto';
+    var light = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+    var theme = pref === 'auto' ? (light ? 'light' : 'dark') : pref;
+    if (theme !== 'dark' && theme !== 'light') { theme = 'dark'; pref = 'auto'; }
+    d.dataset.theme = theme;
+    d.dataset.themePref = pref;
+    d.style.colorScheme = theme;
+    if (localStorage.getItem('anas-motion') === 'reduce') { d.dataset.motion = 'reduce'; }
+  } catch (e) { d.dataset.theme = d.dataset.theme || 'dark'; }
+})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#contenu">تخطَّ إلى المحتوى</a>
+<header class="site-header" id="top">
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress"></span></div>
+  <div class="container header-inner">
+    <a class="logo" href="index.html" dir="ltr" aria-label="أنس آيت العسري — الصفحة الرئيسية"><span class="logo-mark" aria-hidden="true">&gt;_</span><span class="logo-text">anas<span>@</span>portfolio<small>:~$</small></span></a>
+    <nav class="main-nav" aria-label="التنقل الرئيسي"><ul><li><a href="#apropos" data-nav-link>نبذة عني</a></li><li><a href="#competences" data-nav-link>المهارات</a></li><li><a href="#projets" data-nav-link>المشاريع</a></li><li><a href="#cours" data-nav-link>المقررات</a></li><li><a href="#parcours" data-nav-link>المسار</a></li><li><a href="#objectifs" data-nav-link>الأهداف</a></li><li><a href="#contact" data-nav-link>التواصل</a></li></ul></nav>
+    <div class="header-tools">
+      <div class="lang-switch desktop-only" role="group" aria-label="اللغة"><a href="../index.html" hreflang="fr" lang="fr" title="Français">Français</a><a href="../en/index.html" hreflang="en" lang="en" title="English">English</a><a href="../ar/index.html" hreflang="ar" lang="ar" title="العربية" aria-current="true">العربية</a></div>
+      <label class="theme-control">
+        <span class="theme-icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.2"/><path d="M12 3.8a8.2 8.2 0 0 0 0 16.4z" fill="currentColor" stroke="none"/></svg></span>
+        <span class="sr">المظهر</span>
+        <select data-theme-select aria-label="المظهر"><option value="auto">تلقائي</option><option value="dark">سيبراني</option><option value="light">فاتح</option></select>
+      </label>
+      <button class="terminal-trigger desktop-only" type="button" data-terminal-open aria-label="فتح الطرفية" title="فتح الطرفية"><span aria-hidden="true">&gt;_</span></button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="فتح القائمة" data-label-open="فتح القائمة" data-label-close="إغلاق القائمة" data-menu-toggle>
+        <svg class="icon menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon close-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobile-panel" data-mobile-panel>
+    <nav aria-label="قائمة التنقل للهاتف"><ul class="mobile-nav"><li><a href="#apropos" data-mobile-link>نبذة عني</a></li><li><a href="#competences" data-mobile-link>المهارات</a></li><li><a href="#projets" data-mobile-link>المشاريع</a></li><li><a href="#cours" data-mobile-link>المقررات</a></li><li><a href="#parcours" data-mobile-link>المسار</a></li><li><a href="#objectifs" data-mobile-link>الأهداف</a></li><li><a href="#contact" data-mobile-link>التواصل</a></li></ul></nav>
+    <div class="mobile-panel-tools">
+      <div class="lang-switch" role="group" aria-label="اللغة"><a href="../index.html" hreflang="fr" lang="fr" title="Français">Français</a><a href="../en/index.html" hreflang="en" lang="en" title="English">English</a><a href="../ar/index.html" hreflang="ar" lang="ar" title="العربية" aria-current="true">العربية</a></div>
+      <button class="btn btn-ghost btn-sm" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span>فتح الطرفية</button>
+    </div>
+  </div>
+</header>
+<main id="contenu">
+<section class="hero" aria-label="تقديم">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="prompt-line" dir="ltr"><span class="prompt-user">anas@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span><span class="prompt-cmd">whoami</span></p>
+      <h1 dir="auto">أنس <span>آيت العسري</span></h1>
+      <p class="role">تقني متخصص في البنية التحتية الرقمية، مسار الأمن السيبراني، متخرج 2027</p>
+      <p class="lead">تقني متخرج في البنية التحتية الرقمية، أستهدف دعم تقنية المعلومات وHelp Desk. أحب البحث عن سبب العطل خطوة بخطوة، ثم شرحه ببساطة للشخص الذي يحتاجه.</p>
+      <ul class="status-chips" aria-label="تقديم"><li class="chip chip--live">الهدف: دعم تقنية المعلومات / Help Desk</li><li class="chip">متخرج 2027</li><li class="chip">التنقل: القنيطرة، الرباط، الدار البيضاء</li></ul>
+      <div class="actions hero-actions">
+        <a class="btn btn-primary" href="../CV_Anas_Ait_Elasri.pdf" download><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><span>تحميل سيرتي الذاتية</span><span class="btn-tag">PDF · بالفرنسية</span></a>
+        <a class="btn btn-ghost" href="#contact"><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span>تواصل معي</span></a>
+        <button class="btn btn-ghost" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span><span>فتح الطرفية</span></button>
+      </div>
+    </div>
+    <aside class="console" aria-label="منهجيتي في التشخيص خلال 4 خطوات" data-console>
+      <div class="panel-bar console-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="panel-title" dir="auto">support_console — منهجية التشخيص</span>
+        <span class="console-tag">4 خطوات</span>
+      </div>
+      <ol class="steps" data-steps><li><span class="step-num" aria-hidden="true">01</span><div class="step-copy"><h3>الاكتشاف</h3><p>أفهم المشكلة مع المستخدم: ماذا يرى؟ منذ متى؟ وما الذي تغيّر؟</p></div></li><li><span class="step-num" aria-hidden="true">02</span><div class="step-copy"><h3>التشخيص</h3><p>أختبر خطوة بخطوة، من الأبسط إلى الأدق: التوصيلات، الشبكة، الإعدادات.</p></div></li><li><span class="step-num" aria-hidden="true">03</span><div class="step-copy"><h3>الإصلاح</h3><p>أطبّق الحل، ثم أتحقق من أن كل شيء يعمل فعلًا.</p></div></li><li><span class="step-num" aria-hidden="true">04</span><div class="step-copy"><h3>التوثيق</h3><p>أكتب المشكلة والحل في تذكرة (تطبيق عملي على Jira)، حتى يجد الفريق الجواب بسهولة.</p></div></li></ol>
+      <p class="console-foot"><span class="console-foot-prompt" aria-hidden="true">$</span><span>في الأمن السيبراني نتبع المنطق نفسه عند وقوع هجوم: نكتشف، نحلّل، نصلح، ثم نُعدّ تقريرًا.</span></p>
+    </aside>
+  </div>
+  <div class="container">
+    <div class="snapshot" aria-label="باختصار"><div class="snapshot-item"><strong>تدريب</strong><span>دعم تقني · أغسطس 2026</span></div><div class="snapshot-item"><strong>4</strong><span>مشاريع موثّقة</span></div><div class="snapshot-item"><strong>3/6</strong><span>دورات Google IT Support مكتملة</span></div></div>
+  </div>
+</section>
+<section class="section" id="apropos" aria-labelledby="apropos-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">01 / نبذة</p><h2 id="apropos-title">نبذة عني</h2></header>
+    <div class="section-body about-body">
+      <div class="about-copy" data-reveal><p>تخرّجت من تكوين البنية التحتية الرقمية، مسار الأمن السيبراني، بمركز CMC تامنسورت بمراكش (2027). يشمل التكوين الدعم التقني والشبكات والأنظمة والأمن السيبراني.</p><p>خلال تكويني، تدربت ميدانيًا: تدريب لمدة شهر في صيانة الحواسيب والطابعات، وأعمال تطبيقية في الشبكات، ومشاريع شخصية في الأتمتة باستعمال Python.</p><p>أبحث عن منصب تقني دعم تقنية المعلومات / Help Desk، أتعلم فيه في الميدان وأساعد المستخدمين يوميًا. أنا مستعد للتنقل بين القنيطرة والرباط والدار البيضاء.</p></div>
+      <div class="panel profile-panel" data-reveal>
+        <div class="panel-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="panel-title" dir="ltr">system.profile</span></div>
+        <dl class="profile-list"><div class="profile-row"><dt>الموقع</dt><dd>مراكش، المغرب</dd></div><div class="profile-row"><dt>التنقل</dt><dd>القنيطرة، الرباط، الدار البيضاء</dd></div><div class="profile-row"><dt>التكوين</dt><dd>تقني متخصص في البنية التحتية الرقمية، مسار الأمن السيبراني — متخرج 2027 (CMC تامنسورت، مراكش)</dd></div><div class="profile-row"><dt>الهدف</dt><dd>تقني دعم تقنية المعلومات / Help Desk</dd></div></dl>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="competences" aria-labelledby="competences-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">02 / المهارات</p><h2 id="competences-title">المهارات</h2><p class="section-intro">ما أستطيع القيام به اليوم، مع التمييز بين ما مارسته فعلًا وما درسته نظريًا فقط.</p></header>
+    <div class="section-body">
+      <div class="legend" role="group" aria-label="مستوى الممارسة" data-reveal><span class="legend-p">تمت ممارسته في الأعمال التطبيقية أو التدريب أو المشاريع</span><span class="legend-n">مفاهيم دُرست في التكوين</span></div>
+      <div class="skill-grid"><article class="skill-card" data-reveal style="--delay:0ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><h3>الدعم التقني</h3></div><ul class="skill-list"><li class="p">تثبيت Windows 10/11</li><li class="p">أقراص الإقلاع (Rufus)</li><li class="p">استنساخ الأقراص (Rescuezilla)</li><li class="p">صيانة الحواسيب والطابعات</li><li class="p">نظام التذاكر (Jira)</li></ul></article><article class="skill-card" data-reveal style="--delay:60ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M12 7.4V12M12 12l-5.5 5.4M12 12l5.5 5.4"/></svg></span><h3>الشبكات</h3></div><ul class="skill-list"><li class="p">عنونة IP والتقسيم الفرعي (subnetting)</li><li class="p">DHCP وDNS</li><li class="p">Packet Tracer</li><li class="p">Wireshark</li><li class="p">Nmap</li><li class="n">VLAN والتوجيه بين VLAN</li></ul></article><article class="skill-card" data-reveal style="--delay:120ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg></span><h3>الأنظمة والبيانات</h3></div><ul class="skill-list"><li class="p">Linux (Mint وUbuntu وKali)</li><li class="p">VMware</li><li class="n">SQL</li></ul></article><article class="skill-card" data-reveal style="--delay:180ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3.2"/><path d="M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h3>الأتمتة</h3></div><ul class="skill-list"><li class="p">Python</li><li class="p">واجهات API (Gemini وOpenRouter)</li><li class="p">n8n</li><li class="p">ffmpeg</li><li class="n">Docker</li></ul></article></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="projets" aria-labelledby="projets-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">03 / الأدلة</p><h2 id="projets-title">المشاريع</h2><p class="section-intro">حالة واقعية، وعملان تطبيقيان في الشبكات، ومشروع شخصي في الأتمتة — معروضة كملفات تقنية.</p></header>
+    <div class="section-body">
+      <div class="filter-bar" data-filters hidden>
+        <div class="filters" role="group" aria-label="تصفية المشاريع حسب المجال"><button class="filter-btn" type="button" data-filter="all" aria-pressed="true">الكل</button><button class="filter-btn" type="button" data-filter="support" aria-pressed="false">الدعم</button><button class="filter-btn" type="button" data-filter="network" aria-pressed="false">الشبكات</button><button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">الأتمتة</button></div>
+        <p class="filter-count" id="project-count" role="status" aria-live="polite"></p>
+      </div>
+      <div class="projects-grid" data-projects><article class="project-card project-card--featured" id="projet-1" data-category="support" data-reveal><div class="ticket-bar"><span class="ticket-id">INC-2026-001</span><span class="ticket-status">تم الحل</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">ملف حادث · تدريب، أغسطس 2026</span></div><div class="project-body"><p class="project-cat">الدعم</p><h3 class="project-title" tabindex="-1">حاسوب بلا اتصال بالإنترنت</h3><p class="project-summary">حالة واقعية عالجتها خلال تدريبي، كتبتها على شكل تذكرة دعم: المشكلة، التشخيص، السبب، والحل.</p><details class="ticket-details"><summary>قراءة الملف</summary><dl><div><dt>المشكلة</dt><dd>أبلغ زبون أن حاسوب عمل لا يستطيع الوصول إلى الإنترنت.</dd></div><div><dt>التشخيص</dt><dd>الموجّه (routeur) واتصال مزوّد الخدمة يعملان، لذلك بحثت في جهة الحاسوب. فشل اختبار الاتصال بين الحاسوب والموجّه. بطاقة الشبكة لا تُظهر أي عطل. في إعدادات TCP/IPv4 كان عنوان IP مُدخلًا يدويًا.</dd></div><div><dt>السبب</dt><dd>عنوان IP ثابت لا يتوافق مع الشبكة، أو يتعارض مع جهاز آخر.</dd></div><div><dt>الحل</dt><dd>التبديل إلى الحصول التلقائي على العنوان، أي عبر DHCP. عاد الاتصال.</dd></div><div><dt>ممارسة جيدة</dt><dd>ترك DHCP يوزّع عناوين الحواسيب، وحصر العناوين الثابتة في الأجهزة التي تحتاجها مثل الطابعة، مع تدوينها.</dd></div></dl></details><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article><article class="project-card" id="projet-2" data-category="network" data-reveal><div class="ticket-bar"><span class="ticket-id">TP-001</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">أعمال تطبيقية · CMC تامنسورت</span></div><figure class="project-media"><div class="media-frame"><img src="../assets/img/packet-tracer.webp" width="1100" height="733" loading="lazy" decoding="async" alt="مخطط شبكة Packet Tracer يضم ثلاثة VLAN: ADMIN وPRD وGUEST، والموجّه R1 وخادمي DHCP وDNS"></div><figcaption>مخطط العمل التطبيقي: VLAN من نوع ADMIN وPRD وGUEST، الموجّه R1، وخدمتا DHCP وDNS.</figcaption></figure><div class="project-body"><p class="project-cat">الشبكات</p><h3 class="project-title" tabindex="-1">شبكة مؤسسة على Packet Tracer</h3><p class="project-summary">تصميم واستكشاف أعطال بنية شبكة تضم VLAN وتوجيهًا بينها، مع خدمتي DHCP وDNS.</p><ul class="tag-list"><li>Packet Tracer</li><li>VLAN</li><li>DHCP</li><li>DNS</li></ul><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article><article class="project-card" id="projet-3" data-category="network" data-reveal><div class="ticket-bar"><span class="ticket-id">TP-002</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">أعمال تطبيقية · CMC تامنسورت</span></div><figure class="project-media"><div class="media-frame"><img src="../assets/img/wireshark.webp" width="589" height="460" loading="lazy" decoding="async" alt="لقطة شاشة لبرنامج Wireshark تعرض حزم بيانات"></div><figcaption>لقطة من العمل التطبيقي.</figcaption></figure><div class="project-body"><p class="project-cat">الشبكات</p><h3 class="project-title" tabindex="-1">تحليل حركة البيانات بين الموجّه والعميل</h3><p class="project-summary">التقاط وقراءة الحزم باستعمال Wireshark، من Kali Linux داخل آلة افتراضية VMware، لمعرفة ما يدور بين الحاسوب والموجّه.</p><ul class="tag-list"><li>Wireshark</li><li>Kali Linux</li><li>VMware</li></ul><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article><article class="project-card" id="projet-4" data-category="automation" data-reveal><div class="ticket-bar"><span class="ticket-id">AUTO-001</span><span class="ticket-sep" aria-hidden="true"></span><span class="ticket-type">مشروع شخصي · الأتمتة</span></div><figure class="project-media"><div class="media-frame"><img src="../assets/img/automatisation.webp" width="1100" height="733" loading="lazy" decoding="async" alt="مخطط المشروع: فيديو، استخراج الصوت، التفريغ النصي، التحليل بالذكاء الاصطناعي، وتقرير JSON/Markdown"></div><figcaption>مخطط سير عمل التحليل.</figcaption></figure><div class="project-body"><p class="project-cat">الأتمتة</p><h3 class="project-title" tabindex="-1">تحليل تلقائي لفيديو طويل</h3><p class="project-summary">سكربت Python يأخذ فيديو مدته 10 إلى 15 دقيقة، يستخرج الصوت بواسطة ffmpeg، ويفرّغه نصيًا عبر Groq Whisper، ثم يجعل نموذجًا لغويًا يحلل النص (OpenRouter مع Groq كاحتياط). ينتج تقريرًا بصيغتي JSON وMarkdown يرصد، مع التوقيتات، المقاطع المناسبة لمقاطع قصيرة.</p><ol class="pipeline"><li>فيديو المدخل (10–15 دقيقة)</li><li>استخراج الصوت — ffmpeg</li><li>التفريغ النصي — Groq Whisper</li><li>التحليل — OpenRouter، Groq كاحتياط</li><li>تقرير JSON + Markdown</li></ol><ul class="tag-list"><li>Python</li><li>ffmpeg</li><li>API</li><li>JSON</li></ul><!-- Lien à ajouter plus tard : renseigner link.url dans content/<langue>/projects.json puis relancer python build.py --></div></article></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="cours" aria-labelledby="cours-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">04 / المقررات</p><h2 id="cours-title">المقررات</h2><p class="section-intro">مقررات تكويني، مع ما يغطيه كل واحد منها.</p></header>
+    <div class="section-body">
+      <div class="course-grid"><article class="course-card" data-reveal style="--delay:0ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M12 7.4V12M12 12l-5.5 5.4M12 12l5.5 5.4"/></svg></span><h3>الأنظمة والشبكات</h3></div><dl class="module-list"><div class="module"><dt>طريقة عمل نظام التشغيل</dt><dd>أنظمة التشغيل المختلفة، ودورها، وطريقة عملها.</dd></div><div class="module"><dt>تصميم شبكة معلوماتية</dt><dd>طبولوجيات الشبكات وإعدادها باستعمال Packet Tracer.</dd></div><div class="module"><dt>إدارة بنية تحتية افتراضية</dt><dd>أنواع المراقبات الافتراضية (hyperviseurs) وحلول المحاكاة الافتراضية.</dd></div></dl></article><article class="course-card" data-reveal style="--delay:70ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="3.2"/><path d="M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h3>الأتمتة والبيانات</h3></div><dl class="module-list"><div class="module"><dt>أتمتة مهام الإدارة</dt><dd>سكربتات Python لأتمتة مهام الإدارة.</dd></div><div class="module"><dt>رهانات نظام المعلومات</dt><dd>مراحل نظام المعلومات وقواعد البيانات باستعمال SQL.</dd></div></dl></article><article class="course-card" data-reveal style="--delay:140ms"><div class="skill-head"><span class="skill-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.4-2.9 8.2-7 10-4.1-1.8-7-5.6-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>الأمن السيبراني</h3></div><dl class="module-list"><div class="module"><dt>تأمين نظام المعلومات</dt><dd>التوفر والسلامة والسرية، ومبدأ AAA: المصادقة والتفويض والتتبع. مقياس تخصص في السنة الثانية.</dd></div><div class="module"><dt>منهجيات اختبار الاختراق</dt><dd>مراحل اختبار الاختراق في إطار قانوني، من الاجتماع مع العميل إلى التقرير، مع OSINT والأدوات.</dd></div><div class="module"><dt>الهجمات وحوادث الأمن السيبراني</dt><dd>أنواع الهجمات وإدارة الحوادث.</dd></div><div class="module"><dt>طرق التحقيق الرقمي</dt><dd>الطرق المعتمدة للتحقيق بعد وقوع حادث.</dd></div></dl></article></div>
+    </div>
+  </div>
+</section>
+<section class="section" id="parcours" aria-labelledby="parcours-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">05 / المسار</p><h2 id="parcours-title">المسار</h2></header>
+    <div class="section-body">
+      <div class="timeline-phases"><div class="timeline-phase timeline-phase--past"><h3 class="phase-label">الماضي</h3><ol class="timeline"><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2003</span></div><h3>الميلاد</h3></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">حوالي 2010</span></div><h3>بداية التعليم الابتدائي</h3></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2023</span></div><h3>بكالوريا علمية، مسلك الفيزياء</h3><p>بميزة حسن.</p></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2023 – 2025</span></div><h3>DEUST MIPC</h3><p>سنتان بكلية العلوم والتقنيات.</p></li></ol></div><div class="timeline-phase timeline-phase--present"><h3 class="phase-label">الحاضر</h3><ol class="timeline"><li class="timeline-item is-current" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2025 – 2027</span><span class="badge badge--current">متخرج 2027</span></div><h3>تقني متخصص في البنية التحتية الرقمية، مسار الأمن السيبراني، متخرج</h3><p>CMC تامنسورت، مراكش.</p></li><li class="timeline-item" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">أغسطس 2026</span><span class="badge badge--done">مكتمل</span></div><h3>تدريب لمدة شهر في الدعم التقني</h3><p>متجر لبيع الأجهزة الإلكترونية، مراكش. تشخيص وإصلاح الطابعات، تثبيت أنظمة التشغيل، وصيانة حواسيب العمل.</p></li><li class="timeline-item is-current" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">2026</span><span class="badge badge--current">جارٍ</span></div><h3>مشاريع شخصية وتكوين ذاتي</h3><p>سكربتات Python وسير عمل n8n، دورات عبر الإنترنت (Google IT Support)، وتدريب عملي على TryHackMe.</p></li></ol></div><div class="timeline-phase timeline-phase--future"><h3 class="phase-label">المستقبل</h3><ol class="timeline"><li class="timeline-item is-future" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">الهدف الأول</span><span class="badge badge--future">قادم</span></div><h3>منصب تقني دعم تقنية المعلومات / Help Desk</h3><p>لفهم كيفية عمل نظام معلومات حقيقي، قبل تأمينه.</p></li><li class="timeline-item is-future" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">لاحقًا</span><span class="badge badge--future">قادم</span></div><h3>شهادة مهنية (licence professionnelle)</h3><p>لمواصلة دراستي مع العمل.</p></li><li class="timeline-item is-future" data-reveal><div class="timeline-meta"><span class="timeline-date" dir="auto">على المدى الطويل</span><span class="badge badge--future">قادم</span></div><h3>منصب تحقيق في الأمن السيبراني</h3><p>تحليل الحوادث والاستخبارات حول التهديدات، في خدمة بلدي.</p></li></ol></div></div>
+      <div class="path-grid">
+        <section class="panel" aria-labelledby="certs-title" data-reveal>
+          <h3 class="panel-heading" id="certs-title">الشهادات والدورات عبر الإنترنت</h3>
+          <ul class="cert-list"><li><div class="cert-head"><span class="cert-title" dir="auto">Google IT Support Professional Certificate (Coursera)</span><span class="badge badge--current">قيد الإنجاز</span></div><span class="cert-meta">3 دورات مكتملة من أصل 6، والباقي قيد الإنجاز</span><div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="3" aria-label="Google IT Support Professional Certificate (Coursera) — 3 دورات مكتملة من أصل 6، والباقي قيد الإنجاز"><span style="width:50.0%"></span></div></li><li><div class="cert-head"><span class="cert-title" dir="auto">Cisco Networking Academy (NetAcad)، عبر Coursera</span><span class="badge badge--done">مكتمل</span></div></li><li><div class="cert-head"><span class="cert-title" dir="auto">Introduction to Cybersecurity Fundamentals (Coursera)</span><span class="badge badge--done">مكتمل</span></div></li></ul>
+        </section>
+        <section class="panel" aria-labelledby="langs-title" data-reveal style="--delay:80ms">
+          <h3 class="panel-heading" id="langs-title">اللغات</h3>
+          <ul class="lang-list"><li><span class="lang-name">العربية</span><span class="lang-right"><span class="lang-level">اللغة الأم</span><span class="lang-code" dir="ltr">الأم</span></span></li><li><span class="lang-name">الفرنسية</span><span class="lang-right"><span class="lang-level">المستوى A2</span><span class="lang-code" dir="ltr">A2</span></span></li><li><span class="lang-name">الإنجليزية</span><span class="lang-right"><span class="lang-level">المستوى A2</span><span class="lang-code" dir="ltr">A2</span></span></li></ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="objectifs" aria-labelledby="objectifs-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">06 / الأهداف</p><h2 id="objectifs-title">الأهداف وخطة العمل</h2></header>
+    <div class="section-body goals-body">
+      <div class="goal-block" data-reveal>
+        <h3 class="goal-subtitle">تحليل SWOT</h3>
+        <p class="goal-intro">أين أقف اليوم، مع نقاط قوتي وما أحتاج إلى تحسينه.</p>
+        <div class="swot-grid"><article class="swot-card swot-card--strengths" data-code="S"><div class="swot-head"><h4>نقاط القوة</h4><span class="swot-sub">ما يأتي مني</span></div><ul><li>أكوّن نفسي بنفسي: TryHackMe، ودروس مرئية، ومشاريع Python وn8n.</li><li>أصلح الأعطال بمنهجية، خطوة بخطوة (التدريب والأعمال التطبيقية).</li><li>أساسيات متينة في الشبكات والأنظمة.</li></ul></article><article class="swot-card swot-card--weaknesses" data-code="W"><div class="swot-head"><h4>نقاط الضعف</h4><span class="swot-sub">ما أشتغل عليه</span></div><ul><li>مستواي في اللغات (A2)، وأريد تحسينه.</li><li>التواصل والتحدث أمام الجمهور.</li></ul></article><article class="swot-card swot-card--opportunities" data-code="O"><div class="swot-head"><h4>الفرص</h4><span class="swot-sub">ما يأتي من الخارج</span></div><ul><li>طلب قوي على الدعم التقني: شركات كثيرة وزبائن ومشاكل تقنية يومية.</li><li>الرقمنة في المغرب (استراتيجية المغرب الرقمي 2030، مراكز البيانات) تخلق احتياجات في البنية التحتية والأمن.</li></ul></article><article class="swot-card swot-card--threats" data-code="T"><div class="swot-head"><h4>التهديدات</h4><span class="swot-sub">ما قد يعيقني</span></div><ul><li>قلة الخبرة في الشركات.</li><li>عروض عمل تتطلب مستوى جيدًا في الفرنسية.</li></ul></article></div>
+      </div>
+      <div class="goal-block" data-reveal>
+        <h3 class="goal-subtitle">هدف SMART</h3>
+        <p class="smart-statement">الحصول على منصب تقني دعم تقنية المعلومات / Help Desk في المغرب خلال 6 أشهر بعد تخرجي.</p>
+        <dl class="smart-list"><div class="smart-row"><dt>محدد</dt><dd>منصب تقني دعم تقنية المعلومات / Help Desk في شركة بالمغرب.</dd></div><div class="smart-row"><dt>قابل للقياس</dt><dd>5 ترشيحات مستهدفة شهريًا، أتتبعها في جدول، إلى حين الحصول على عرض واحد على الأقل.</dd></div><div class="smart-row"><dt>قابل للتحقيق</dt><dd>لديّ بالفعل تدريب في صيانة الأعطال، وأساسيات في الشبكات والأنظمة، وبداية شهادة Google IT Support، وهذا الموقع.</dd></div><div class="smart-row"><dt>واقعي</dt><dd>الدعم التقني يعلّمني كيف يعمل النظام الحقيقي، وما يجب معرفته لتأمينه بعد ذلك.</dd></div><div class="smart-row"><dt>زمني</dt><dd>خلال 6 أشهر بعد تخرجي في 2027.</dd></div></dl>
+        <p class="smart-vision">بعد أول منصب، أواصل دراستي في شهادة مهنية (licence professionnelle). وعلى المدى الطويل، أرى نفسي في منصب تحقيق في الأمن السيبراني، لأضع مهاراتي في خدمة بلدي، في إطار استراتيجية المغرب الرقمي 2030 وتطوير مراكز البيانات.</p>
+      </div>
+      <div class="goal-block" data-reveal>
+        <h3 class="goal-subtitle">خطة العمل</h3>
+        <p class="goal-intro">خطوات عملية لتحقيق هذا الهدف، لكل واحدة نتيجة قابلة للتحقق.</p>
+        <ol class="plan-list"><li class="plan-step"><span class="plan-num" aria-hidden="true">01</span><div class="plan-main"><h4>إكمال شهادة Google IT Support</h4><p>بقي لي 3 دورات من أصل 6.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">الموعد</span><span class="plan-value">من الشهر 1 إلى الشهر 3</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">النتيجة المنتظرة</span><span class="plan-value">النجاح في الدورات الست والحصول على الشهادة</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">02</span><div class="plan-main"><h4>الانتقال من A2 إلى B1 في اللغات</h4><p>30 دقيقة يوميًا في الفرنسية والإنجليزية.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">الموعد</span><span class="plan-value">من الشهر 1 إلى الشهر 6، اختبار كل شهرين</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">النتيجة المنتظرة</span><span class="plan-value">مستوى B1 في اختبار الشهر 6</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">03</span><div class="plan-main"><h4>التدرّب على التحدث أمام الجمهور</h4><p>تقديم مشروع في 5 دقائق أمام القسم أو عبر فيديو.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">الموعد</span><span class="plan-value">مرة كل شهر</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">النتيجة المنتظرة</span><span class="plan-value">6 عروض تقديمية وتقييم من مدرّب</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">04</span><div class="plan-main"><h4>ممارسة الدعم التقني</h4><p>إنشاء تذاكر في Jira وكتابة بطاقات حوادث للموقع.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">الموعد</span><span class="plan-value">كل أسبوع</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">النتيجة المنتظرة</span><span class="plan-value">بطاقتا حادث جديدتان كل شهر</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">05</span><div class="plan-main"><h4>الترشح لمناصب</h4><p>الترشح لعروض مستهدفة بسيرة ذاتية ورسالة تحفيزية مخصصتين. إعادة التواصل بعد 7 إلى 10 أيام.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">الموعد</span><span class="plan-value">منذ الشهر 1</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">النتيجة المنتظرة</span><span class="plan-value">5 ترشيحات شهريًا، و3 مقابلات على الأقل، وعرض واحد خلال 6 أشهر</span></div></li><li class="plan-step"><span class="plan-num" aria-hidden="true">06</span><div class="plan-main"><h4>التحضير للشهادة المهنية</h4><p>اختيار التكوين وإيداع ملفي.</p></div><div class="plan-meta plan-meta--when"><span class="plan-label">الموعد</span><span class="plan-value">بعد حوالي سنة من الخبرة</span></div><div class="plan-meta plan-meta--result"><span class="plan-label">النتيجة المنتظرة</span><span class="plan-value">ملف واحد مودع</span></div></li></ol>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section contact-section" id="contact" aria-labelledby="contact-title">
+  <div class="container section-grid">
+    <header class="section-head" data-reveal><p class="kicker">07 / التواصل</p><h2 id="contact-title">التواصل</h2></header>
+    <div class="section-body">
+      <div class="contact-panel" data-reveal>
+        <div class="panel-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="panel-title" dir="ltr">contact.sh</span></div>
+        <div class="contact-inner">
+          <p class="prompt-line" dir="ltr"><span class="prompt-user">anas@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span><span class="prompt-cmd">mail -s &quot;Opportunity&quot; anasaitelasri@gmail.com</span></p>
+          <h3 class="contact-title">منصب في الدعم التقني، مقابلة، أو سؤال؟</h3>
+          <p class="contact-lead">لمنصب في دعم تقنية المعلومات، أو مقابلة، أو سؤال حول مشاريعي، أسهل طريقة هي مراسلتي عبر البريد الإلكتروني. أنا مستعد للتنقل بين القنيطرة والرباط والدار البيضاء.</p>
+          <p class="email-label">البريد الإلكتروني</p>
+          <div class="email-row">
+            <a class="email-link" href="mailto:anasaitelasri@gmail.com">anasaitelasri@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="anasaitelasri@gmail.com" data-copied="تم نسخ البريد الإلكتروني!" data-copy-error="تعذّر النسخ. حدّد العنوان يدويًا." aria-label="نسخ البريد — anasaitelasri@gmail.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span data-copy-label>نسخ البريد</span></button>
+          </div>
+          <p class="contact-status">التنقل: القنيطرة، الرباط، الدار البيضاء · المغرب</p>
+          <div class="actions contact-actions">
+            <a class="btn btn-primary" href="https://www.linkedin.com/in/anas-ait-elasri/" target="_blank" rel="noopener noreferrer"><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.1 0l2-2a5 5 0 0 0-7.1-7.1l-1 1"/><path d="M14 11a5 5 0 0 0-7.1 0l-2 2a5 5 0 0 0 7.1 7.1l1-1"/></svg></span><span>ملفي على LinkedIn</span><span class="btn-icon btn-icon-end"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M10 6H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg></span></a>
+            <a class="btn btn-ghost" href="../CV_Anas_Ait_Elasri.pdf" download><span class="btn-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><span>تحميل سيرتي الذاتية (PDF · بالفرنسية)</span></a>
+            <button class="btn btn-ghost" type="button" data-terminal-open><span class="term-glyph" aria-hidden="true">&gt;_</span><span>فتح الطرفية</span></button>
+          </div>
+          <p class="sr" id="copy-status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo logo--footer" href="index.html" dir="ltr" aria-label="أنس آيت العسري — الصفحة الرئيسية"><span class="logo-mark" aria-hidden="true">&gt;_</span><span class="logo-text">anas<span>@</span>portfolio</span></a>
+      <p class="footer-copy">© 2026 Anas Ait Elasri · مراكش. جميع الحقوق محفوظة.</p>
+      <p class="footer-note">موقع ثابت، بلا ملفات تعريف ارتباط ولا أدوات تتبّع.</p>
+    </div>
+    <div class="footer-settings">
+      <label class="motion-control">
+        <span class="motion-label">الحركة</span>
+        <select data-motion-select aria-label="تفضيل الحركة">
+          <option value="system">حسب النظام</option>
+          <option value="reduce">مخفّفة</option>
+        </select>
+      </label>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<dialog class="terminal-modal" id="terminal" aria-labelledby="terminal-title" dir="ltr">
+  <div class="terminal-shell">
+    <div class="terminal-bar"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="terminal-title" id="terminal-title">anas@portfolio — terminal</span><button class="terminal-close" type="button" data-terminal-close aria-label="إغلاق الطرفية" title="إغلاق الطرفية"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="terminal-body">
+      <div class="terminal-output" id="terminal-output" role="log" aria-live="polite" aria-relevant="additions"></div>
+      <form class="terminal-form" id="terminal-form" autocomplete="off" novalidate>
+        <label class="terminal-prompt" for="terminal-input" aria-hidden="true">anas@portfolio:~$</label>
+        <input id="terminal-input" name="command" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send" aria-label="أدخل أمرًا">
+      </form>
+    </div>
+  </div>
+</dialog>
+<script type="application/json" id="site-data">{"lang": "ar", "langPaths": {"fr": "../index.html", "en": "../en/index.html", "ar": "../ar/index.html"}, "themeColors": {"dark": "#081018", "light": "#f4f0e6"}, "terminal": {"title": "anas@portfolio — terminal", "close": "إغلاق الطرفية", "input_label": "أدخل أمرًا", "welcome": ["مرحبًا بك في طرفية موقعي.", "اكتب help لعرض الأوامر المتاحة."], "help": [["help", "عرض هذه المساعدة."], ["whoami", "من أنا، في سطر واحد."], ["status", "التكوين والهدف والتنقل."], ["skills", "المهارات الممارسة والمفاهيم."], ["projects", "عرض المشاريع الموثّقة."], ["open <1-4>", "الانتقال إلى مشروع في الصفحة."], ["contact", "وسائل التواصل والتنقل."], ["cv", "فتح السيرة الذاتية بصيغة PDF."], ["theme dark|light|auto", "تغيير المظهر."], ["lang fr|en|ar", "تغيير اللغة."], ["clear", "مسح الطرفية."], ["exit", "إغلاق الطرفية."]], "whoami": "أنس آيت العسري — تقني متخصص في البنية التحتية الرقمية، مسار الأمن السيبراني، متخرج 2027. الهدف: دعم تقنية المعلومات وHelp Desk.", "status": "التكوين: تقني متخصص في البنية التحتية الرقمية، مسار الأمن السيبراني (متخرج 2027)\nالهدف: تقني دعم تقنية المعلومات / Help Desk\nالتنقل: القنيطرة، الرباط، الدار البيضاء", "skills": "الدعم: Windows 10/11، Rufus، Rescuezilla، صيانة الحواسيب والطابعات، Jira\nالشبكات: IP/subnetting، DHCP، DNS، Packet Tracer، Wireshark، Nmap\nالأنظمة: Linux، VMware · مفاهيم SQL\nالأتمتة: Python، API، n8n، ffmpeg · مفاهيم Docker", "projects_intro": "المشاريع الموثّقة — اكتب open <رقم> لعرض المشروع:", "projects_list": ["1. [الدعم] حاسوب بلا اتصال بالإنترنت", "2. [الشبكات] شبكة مؤسسة على Packet Tracer", "3. [الشبكات] تحليل حركة البيانات بين الموجّه والعميل", "4. [الأتمتة] تحليل تلقائي لفيديو طويل"], "open_usage": "الاستعمال: open <1-4>", "open_invalid": "المشروع غير موجود. اختر رقمًا بين 1 و4.", "contact": ["البريد الإلكتروني: anasaitelasri@gmail.com", "LinkedIn: linkedin.com/in/anas-ait-elasri", "التنقل: القنيطرة، الرباط، الدار البيضاء · المغرب"], "cv_open": "جارٍ فتح السيرة الذاتية (PDF بالفرنسية)…", "theme_usage": "الاستعمال: theme dark | light | auto", "theme_set": "تم تطبيق المظهر: {value}.", "lang_usage": "الاستعمال: lang fr | en | ar", "lang_set": "جارٍ تحميل النسخة: {value}…", "not_found": "أمر غير معروف: {cmd}. اكتب help لعرض قائمة الأوامر.", "exit_msg": "جارٍ إغلاق الطرفية…"}, "contactEmail": "anasaitelasri@gmail.com", "cvUrl": "../CV_Anas_Ait_Elasri.pdf", "projectCounts": {"many": "{n} مشاريع معروضة", "one": "مشروع واحد معروض"}}</script>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

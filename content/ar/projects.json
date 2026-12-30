@@ -1,0 +1,69 @@
+{
+  "kicker": "03 / الأدلة",
+  "title": "المشاريع",
+  "intro": "حالة واقعية، وعملان تطبيقيان في الشبكات، ومشروع شخصي في الأتمتة — معروضة كملفات تقنية.",
+  "filters": [
+    {"id": "all", "label": "الكل"},
+    {"id": "support", "label": "الدعم"},
+    {"id": "network", "label": "الشبكات"},
+    {"id": "automation", "label": "الأتمتة"}
+  ],
+  "incident": {
+    "id": "incident",
+    "ticket": "INC-2026-001",
+    "status": "تم الحل",
+    "type": "ملف حادث · تدريب، أغسطس 2026",
+    "category": "support",
+    "category_label": "الدعم",
+    "title": "حاسوب بلا اتصال بالإنترنت",
+    "summary": "حالة واقعية عالجتها خلال تدريبي، كتبتها على شكل تذكرة دعم: المشكلة، التشخيص، السبب، والحل.",
+    "details_label": "قراءة الملف",
+    "rows": [
+      {"dt": "المشكلة", "dd": "أبلغ زبون أن حاسوب عمل لا يستطيع الوصول إلى الإنترنت."},
+      {"dt": "التشخيص", "dd": "الموجّه (routeur) واتصال مزوّد الخدمة يعملان، لذلك بحثت في جهة الحاسوب. فشل اختبار الاتصال بين الحاسوب والموجّه. بطاقة الشبكة لا تُظهر أي عطل. في إعدادات TCP/IPv4 كان عنوان IP مُدخلًا يدويًا."},
+      {"dt": "السبب", "dd": "عنوان IP ثابت لا يتوافق مع الشبكة، أو يتعارض مع جهاز آخر."},
+      {"dt": "الحل", "dd": "التبديل إلى الحصول التلقائي على العنوان، أي عبر DHCP. عاد الاتصال."},
+      {"dt": "ممارسة جيدة", "dd": "ترك DHCP يوزّع عناوين الحواسيب، وحصر العناوين الثابتة في الأجهزة التي تحتاجها مثل الطابعة، مع تدوينها."}
+    ],
+    "link": null
+  },
+  "items": [
+    {
+      "id": "packet-tracer",
+      "ticket": "TP-001",
+      "type": "أعمال تطبيقية · CMC تامنسورت",
+      "category": "network",
+      "category_label": "الشبكات",
+      "title": "شبكة مؤسسة على Packet Tracer",
+      "summary": "تصميم واستكشاف أعطال بنية شبكة تضم VLAN وتوجيهًا بينها، مع خدمتي DHCP وDNS.",
+      "tags": ["Packet Tracer", "VLAN", "DHCP", "DNS"],
+      "image": {"file": "packet-tracer.webp", "width": 1100, "height": 733, "alt": "مخطط شبكة Packet Tracer يضم ثلاثة VLAN: ADMIN وPRD وGUEST، والموجّه R1 وخادمي DHCP وDNS", "caption": "مخطط العمل التطبيقي: VLAN من نوع ADMIN وPRD وGUEST، الموجّه R1، وخدمتا DHCP وDNS."},
+      "link": {"url": "", "label": "عرض ملف المشروع"}
+    },
+    {
+      "id": "wireshark",
+      "ticket": "TP-002",
+      "type": "أعمال تطبيقية · CMC تامنسورت",
+      "category": "network",
+      "category_label": "الشبكات",
+      "title": "تحليل حركة البيانات بين الموجّه والعميل",
+      "summary": "التقاط وقراءة الحزم باستعمال Wireshark، من Kali Linux داخل آلة افتراضية VMware، لمعرفة ما يدور بين الحاسوب والموجّه.",
+      "tags": ["Wireshark", "Kali Linux", "VMware"],
+      "image": {"file": "wireshark.webp", "width": 589, "height": 460, "alt": "لقطة شاشة لبرنامج Wireshark تعرض حزم بيانات", "caption": "لقطة من العمل التطبيقي."},
+      "link": {"url": "", "label": "عرض ملاحظات العمل التطبيقي"}
+    },
+    {
+      "id": "automatisation",
+      "ticket": "AUTO-001",
+      "type": "مشروع شخصي · الأتمتة",
+      "category": "automation",
+      "category_label": "الأتمتة",
+      "title": "تحليل تلقائي لفيديو طويل",
+      "summary": "سكربت Python يأخذ فيديو مدته 10 إلى 15 دقيقة، يستخرج الصوت بواسطة ffmpeg، ويفرّغه نصيًا عبر Groq Whisper، ثم يجعل نموذجًا لغويًا يحلل النص (OpenRouter مع Groq كاحتياط). ينتج تقريرًا بصيغتي JSON وMarkdown يرصد، مع التوقيتات، المقاطع المناسبة لمقاطع قصيرة.",
+      "tags": ["Python", "ffmpeg", "API", "JSON"],
+      "pipeline": ["فيديو المدخل (10–15 دقيقة)", "استخراج الصوت — ffmpeg", "التفريغ النصي — Groq Whisper", "التحليل — OpenRouter، Groq كاحتياط", "تقرير JSON + Markdown"],
+      "image": {"file": "automatisation.webp", "width": 1100, "height": 733, "alt": "مخطط المشروع: فيديو، استخراج الصوت، التفريغ النصي، التحليل بالذكاء الاصطناعي، وتقرير JSON/Markdown", "caption": "مخطط سير عمل التحليل."},
+      "link": {"url": "", "label": "عرض الكود على GitHub"}
+    }
+  ]
+}

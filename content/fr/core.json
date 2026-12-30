@@ -1,0 +1,649 @@
+{
+  "dir": "ltr",
+  "lang_name": "Français",
+  "name_html": "Anas <span>Ait Elasri</span>",
+  "meta": {
+    "title": "Anas Ait Elasri · Technicien en infrastructure digitale, support IT et Help Desk",
+    "description": "Portfolio d’Anas Ait Elasri, technicien diplômé en infrastructure digitale (option cybersécurité), orienté support IT et Help Desk : compétences, projets, parcours et CV."
+  },
+  "ui": {
+    "skip": "Aller au contenu",
+    "brand_aria": "Anas Ait Elasri — accueil",
+    "nav_label": "Navigation principale",
+    "nav": {
+      "about": "À propos",
+      "skills": "Compétences",
+      "projects": "Projets",
+      "courses": "Cours",
+      "path": "Parcours",
+      "goals": "Objectifs",
+      "contact": "Contact"
+    },
+    "menu_toggle": "Menu",
+    "open_menu": "Ouvrir le menu",
+    "close_menu": "Fermer le menu",
+    "theme_label": "Thème",
+    "theme_auto": "Auto",
+    "theme_dark": "Cyber",
+    "theme_light": "Clair",
+    "lang_label": "Langue",
+    "terminal": "Ouvrir le terminal",
+    "mobile_nav_label": "Navigation mobile",
+    "hero_label": "Présentation",
+    "console_label": "Ma méthode de dépannage en 4 étapes",
+    "snapshot_label": "En bref",
+    "filters_label": "Filtrer les projets par domaine",
+    "project_count": "{n} projets affichés",
+    "project_count_one": "1 projet affiché",
+    "skills_legend_label": "Niveau de pratique",
+    "train_label": "En cours de formation"
+  },
+  "hero": {
+    "prompt": "whoami",
+    "role": "Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé 2027",
+    "lead": "Technicien diplômé en infrastructure digitale, je vise le support IT et le Help Desk. J’aime chercher la cause d’une panne étape par étape, puis l’expliquer simplement à la personne qui en a besoin.",
+    "chips": [
+      "Objectif : support IT / Help Desk",
+      "Diplômé 2027",
+      "Mobile : Kénitra, Rabat, Casablanca"
+    ],
+    "cta_cv": "Télécharger mon CV",
+    "cta_contact": "Me contacter",
+    "cta_terminal": "Ouvrir le terminal",
+    "cv_note": "PDF · français",
+    "console_title": "support_console — méthode de dépannage",
+    "console_tag": "4 étapes",
+    "steps": [
+      {
+        "title": "Détecter",
+        "text": "Je comprends le problème avec l’utilisateur : que voit-il, depuis quand, qu’est-ce qui a changé ?"
+      },
+      {
+        "title": "Diagnostiquer",
+        "text": "Je teste étape par étape, du plus simple au plus précis : branchements, réseau, configuration."
+      },
+      {
+        "title": "Corriger",
+        "text": "J’applique la solution, puis je vérifie que tout fonctionne vraiment."
+      },
+      {
+        "title": "Documenter",
+        "text": "J’écris le problème et la solution dans un ticket (pratique sur Jira), pour que l’équipe retrouve la réponse."
+      }
+    ],
+    "console_note": "En cybersécurité, on suit la même logique face à une attaque : détecter, analyser, corriger, rendre compte.",
+    "snapshot": [
+      {
+        "value": "Stage",
+        "label": "Support technique · août 2026"
+      },
+      {
+        "value": "4",
+        "label": "projets documentés"
+      },
+      {
+        "value": "3/6",
+        "label": "cours Google IT Support terminés"
+      }
+    ]
+  },
+  "about": {
+    "kicker": "01 / profil",
+    "title": "À propos",
+    "paragraphs": [
+      "Je suis diplômé de la formation d’Infrastructure Digitale, option Cybersécurité, du CMC Tamansourt à Marrakech (2027). Elle couvre le support, les réseaux, les systèmes et la cybersécurité.",
+      "Pendant ma formation, j’ai pratiqué : un stage d’un mois en dépannage de postes et d’imprimantes, des travaux pratiques réseau, et des projets personnels d’automatisation en Python.",
+      "Je cherche un poste de technicien support IT / Help Desk, où je peux apprendre sur le terrain et aider les utilisateurs au quotidien. Je suis mobile sur Kénitra, Rabat et Casablanca."
+    ],
+    "panel_title": "system.profile",
+    "profile": [
+      {
+        "label": "Localisation",
+        "value": "Marrakech, Maroc"
+      },
+      {
+        "label": "Mobilité",
+        "value": "Kénitra, Rabat, Casablanca"
+      },
+      {
+        "label": "Formation",
+        "value": "Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité — diplômé 2027 (CMC Tamansourt, Marrakech)"
+      },
+      {
+        "label": "Objectif",
+        "value": "Technicien support IT / Help Desk"
+      }
+    ]
+  },
+  "skills": {
+    "kicker": "02 / compétences",
+    "title": "Compétences",
+    "intro": "Ce que je sais faire aujourd’hui, distingué selon que je l’ai pratiqué ou seulement vu en cours.",
+    "legend": [
+      "Pratiqué en TP, en stage ou en projet",
+      "Notions vues en cours"
+    ],
+    "groups": [
+      {
+        "icon": "support",
+        "title": "Support",
+        "items": [
+          {
+            "name": "Installation de Windows 10/11",
+            "level": "p"
+          },
+          {
+            "name": "Clés bootables (Rufus)",
+            "level": "p"
+          },
+          {
+            "name": "Clonage de disques (Rescuezilla)",
+            "level": "p"
+          },
+          {
+            "name": "Dépannage de postes et d’imprimantes",
+            "level": "p"
+          },
+          {
+            "name": "Ticketing (Jira)",
+            "level": "p"
+          }
+        ]
+      },
+      {
+        "icon": "network",
+        "title": "Réseau",
+        "items": [
+          {
+            "name": "Adressage IP et subnetting",
+            "level": "p"
+          },
+          {
+            "name": "DHCP et DNS",
+            "level": "p"
+          },
+          {
+            "name": "Packet Tracer",
+            "level": "p"
+          },
+          {
+            "name": "Wireshark",
+            "level": "p"
+          },
+          {
+            "name": "Nmap",
+            "level": "p"
+          },
+          {
+            "name": "VLAN et routage inter-VLAN",
+            "level": "n"
+          }
+        ]
+      },
+      {
+        "icon": "system",
+        "title": "Systèmes et données",
+        "items": [
+          {
+            "name": "Linux (Mint, Ubuntu, Kali)",
+            "level": "p"
+          },
+          {
+            "name": "VMware",
+            "level": "p"
+          },
+          {
+            "name": "SQL",
+            "level": "n"
+          }
+        ]
+      },
+      {
+        "icon": "automation",
+        "title": "Automatisation",
+        "items": [
+          {
+            "name": "Python",
+            "level": "p"
+          },
+          {
+            "name": "API (Gemini, OpenRouter)",
+            "level": "p"
+          },
+          {
+            "name": "n8n",
+            "level": "p"
+          },
+          {
+            "name": "ffmpeg",
+            "level": "p"
+          },
+          {
+            "name": "Docker",
+            "level": "n"
+          }
+        ]
+      }
+    ]
+  },
+  "courses": {
+    "kicker": "04 / cours",
+    "title": "Cours",
+    "intro": "Les modules de ma formation, avec ce que chacun couvre.",
+    "groups": [
+      {
+        "icon": "network",
+        "title": "Systèmes et réseaux",
+        "modules": [
+          {
+            "title": "Fonctionnement d’un système d’exploitation",
+            "text": "Les différents systèmes d’exploitation, leur rôle et leur fonctionnement."
+          },
+          {
+            "title": "Concevoir un réseau informatique",
+            "text": "Les topologies réseau et leur configuration sous Packet Tracer."
+          },
+          {
+            "title": "Gérer une infrastructure virtualisée",
+            "text": "Les types d’hyperviseurs et les solutions de virtualisation."
+          }
+        ]
+      },
+      {
+        "icon": "automation",
+        "title": "Automatisation et données",
+        "modules": [
+          {
+            "title": "Automatisation des tâches d’administration",
+            "text": "Des scripts Python pour automatiser des tâches d’administration."
+          },
+          {
+            "title": "Les enjeux d’un système d’information",
+            "text": "Les étapes d’un système d’information et les bases de données avec SQL."
+          }
+        ]
+      },
+      {
+        "icon": "shield",
+        "title": "Cybersécurité",
+        "modules": [
+          {
+            "title": "Sécuriser un système d’information",
+            "text": "Disponibilité, intégrité et confidentialité, et le triple A : authentification, autorisation, traçabilité. Module de spécialité de 2ᵉ année."
+          },
+          {
+            "title": "Méthodologies des tests d’intrusion",
+            "text": "Les étapes d’un test d’intrusion dans un cadre légal, de la réunion avec le client au rapport, avec l’OSINT et les outils."
+          },
+          {
+            "title": "Attaques et incidents de cybersécurité",
+            "text": "Les types d’attaques et la gestion des incidents."
+          },
+          {
+            "title": "Méthodes d’investigation numérique",
+            "text": "Les méthodes pour enquêter après un incident."
+          }
+        ]
+      }
+    ]
+  },
+  "path": {
+    "kicker": "05 / parcours",
+    "title": "Parcours",
+    "phases": [
+      {
+        "key": "past",
+        "label": "Passé",
+        "items": [
+          {
+            "date": "2003",
+            "state": "done",
+            "title": "Naissance"
+          },
+          {
+            "date": "Vers 2010",
+            "state": "done",
+            "title": "Début de l’école primaire"
+          },
+          {
+            "date": "2023",
+            "state": "done",
+            "title": "Baccalauréat scientifique, spécialité Physique",
+            "text": "Mention Bien."
+          },
+          {
+            "date": "2023 – 2025",
+            "state": "done",
+            "title": "DEUST MIPC",
+            "text": "Deux années à la Faculté des Sciences et Techniques."
+          }
+        ]
+      },
+      {
+        "key": "present",
+        "label": "Présent",
+        "items": [
+          {
+            "date": "2025 – 2027",
+            "state": "current",
+            "status": "Diplômé 2027",
+            "title": "Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé",
+            "text": "CMC Tamansourt, Marrakech."
+          },
+          {
+            "date": "Août 2026",
+            "state": "done",
+            "status": "Terminé",
+            "title": "Stage d’un mois en support technique",
+            "text": "Point de vente de matériel électronique, Marrakech. Diagnostic et réparation d’imprimantes, installation de systèmes d’exploitation, dépannage de postes de travail."
+          },
+          {
+            "date": "2026",
+            "state": "current",
+            "status": "En cours",
+            "title": "Projets personnels et auto-formation",
+            "text": "Scripts Python et workflows n8n, cours en ligne (Google IT Support), pratique sur TryHackMe."
+          }
+        ]
+      },
+      {
+        "key": "future",
+        "label": "Futur",
+        "items": [
+          {
+            "date": "Premier objectif",
+            "state": "future",
+            "status": "À venir",
+            "title": "Un poste de technicien support IT / Help Desk",
+            "text": "Pour comprendre comment fonctionne un vrai système d’information, avant de le sécuriser."
+          },
+          {
+            "date": "Ensuite",
+            "state": "future",
+            "status": "À venir",
+            "title": "Une licence professionnelle",
+            "text": "Pour continuer mes études tout en travaillant."
+          },
+          {
+            "date": "À long terme",
+            "state": "future",
+            "status": "À venir",
+            "title": "Un poste d’investigation en cybersécurité",
+            "text": "Analyse d’incidents et renseignement sur les menaces, au service de mon pays."
+          }
+        ]
+      }
+    ],
+    "certs_title": "Certifications et cours en ligne",
+    "certs": [
+      {
+        "title": "Google IT Support Professional Certificate (Coursera)",
+        "state": "current",
+        "status": "En cours",
+        "meta": "3 cours terminés sur 6, la suite est en cours",
+        "progress": {
+          "value": 3,
+          "max": 6
+        }
+      },
+      {
+        "title": "Cisco Networking Academy (NetAcad), suivi sur Coursera",
+        "state": "done",
+        "status": "Terminé"
+      },
+      {
+        "title": "Introduction to Cybersecurity Fundamentals (Coursera)",
+        "state": "done",
+        "status": "Terminé"
+      }
+    ],
+    "langs_title": "Langues",
+    "langs": [
+      {
+        "name": "Arabe",
+        "level": "Langue maternelle",
+        "code": "Natif"
+      },
+      {
+        "name": "Français",
+        "level": "Niveau A2",
+        "code": "A2"
+      },
+      {
+        "name": "Anglais",
+        "level": "Niveau A2",
+        "code": "A2"
+      }
+    ]
+  },
+  "goals": {
+    "kicker": "06 / objectifs",
+    "title": "Objectifs et plan d’action",
+    "swot": {
+      "title": "Analyse SWOT",
+      "intro": "Où j’en suis aujourd’hui, avec mes points forts et ce que je dois améliorer.",
+      "groups": [
+        {
+          "key": "strengths",
+          "code": "S",
+          "title": "Forces",
+          "sub": "Ce qui vient de moi",
+          "items": [
+            "Je me forme seul : TryHackMe, tutoriels, projets Python et n8n.",
+            "Je dépanne avec méthode, étape par étape (stage et TP).",
+            "Des bases solides en réseau et en systèmes."
+          ]
+        },
+        {
+          "key": "weaknesses",
+          "code": "W",
+          "title": "Faiblesses",
+          "sub": "Ce que je travaille",
+          "items": [
+            "Mon niveau de langues (A2), que je veux améliorer.",
+            "La communication et la prise de parole en public."
+          ]
+        },
+        {
+          "key": "opportunities",
+          "code": "O",
+          "title": "Opportunités",
+          "sub": "Ce qui vient de l’extérieur",
+          "items": [
+            "Une demande forte en support IT : beaucoup d’entreprises, de clients et de problèmes techniques au quotidien.",
+            "La digitalisation du Maroc (stratégie Maroc Digital 2030, data centers) crée des besoins en infrastructure et en sécurité."
+          ]
+        },
+        {
+          "key": "threats",
+          "code": "T",
+          "title": "Menaces",
+          "sub": "Ce qui peut me freiner",
+          "items": [
+            "Le manque d’expérience en entreprise.",
+            "Des offres qui demandent un bon niveau de français."
+          ]
+        }
+      ]
+    },
+    "smart": {
+      "title": "Objectif SMART",
+      "statement": "Décrocher un poste de technicien support IT / Help Desk au Maroc dans les 6 mois suivant mon diplôme.",
+      "rows": [
+        {
+          "label": "Spécifique",
+          "text": "Un poste de technicien support IT / Help Desk, dans une entreprise au Maroc."
+        },
+        {
+          "label": "Mesurable",
+          "text": "5 candidatures ciblées par mois, suivies dans un tableau, jusqu’à obtenir au moins une offre."
+        },
+        {
+          "label": "Atteignable",
+          "text": "J’ai déjà un stage de dépannage, des bases en réseau et en systèmes, un début de certificat Google IT Support et ce portfolio."
+        },
+        {
+          "label": "Réaliste",
+          "text": "Le support IT m’apprend comment fonctionne un vrai système, ce qu’il faut connaître pour le sécuriser ensuite."
+        },
+        {
+          "label": "Temporel",
+          "text": "Dans les 6 mois après mon diplôme de 2027."
+        }
+      ],
+      "vision": "Après un premier poste, je continue mes études en licence professionnelle. À long terme, je me vois dans un poste d’investigation en cybersécurité, pour mettre mes compétences au service de mon pays, dans le cadre de la stratégie Maroc Digital 2030 et du développement des data centers."
+    },
+    "plan": {
+      "title": "Plan d’action",
+      "intro": "Les actions concrètes pour atteindre cet objectif, avec un résultat à vérifier pour chacune.",
+      "when_label": "Quand",
+      "result_label": "Résultat attendu",
+      "steps": [
+        {
+          "title": "Terminer le certificat Google IT Support",
+          "text": "Il me reste 3 cours sur 6.",
+          "when": "Mois 1 à 3",
+          "result": "Les 6 cours validés et le certificat obtenu"
+        },
+        {
+          "title": "Passer de A2 à B1 en langues",
+          "text": "30 minutes par jour de français et d’anglais.",
+          "when": "Mois 1 à 6, un test tous les 2 mois",
+          "result": "Niveau B1 au test du mois 6"
+        },
+        {
+          "title": "M’entraîner à parler en public",
+          "text": "Présenter un projet en 5 minutes devant la classe ou en vidéo.",
+          "when": "Une fois par mois",
+          "result": "6 présentations et un retour d’un formateur"
+        },
+        {
+          "title": "Pratiquer le support IT",
+          "text": "Créer des tickets dans Jira et écrire des fiches d’incident pour le portfolio.",
+          "when": "Toutes les semaines",
+          "result": "2 nouvelles fiches d’incident par mois"
+        },
+        {
+          "title": "Candidater",
+          "text": "Postuler à des offres ciblées, avec un CV et une lettre adaptés. Relancer après 7 à 10 jours.",
+          "when": "Dès le mois 1",
+          "result": "5 candidatures par mois, au moins 3 entretiens et une offre en 6 mois"
+        },
+        {
+          "title": "Préparer la licence professionnelle",
+          "text": "Choisir la formation et déposer mon dossier.",
+          "when": "Après environ 1 an d’expérience",
+          "result": "Un dossier déposé"
+        }
+      ]
+    }
+  },
+  "contact": {
+    "kicker": "07 / contact",
+    "title": "Contact",
+    "prompt_subject": "Opportunité",
+    "panel_title": "contact.sh",
+    "headline": "Un poste en support IT, un entretien ou une question ?",
+    "lead": "Pour un poste en support IT, un entretien ou une question sur mes projets, le plus simple est de m’écrire. Je suis mobile sur Kénitra, Rabat et Casablanca.",
+    "email_label": "Adresse e-mail",
+    "copy": "Copier l’e-mail",
+    "copied": "E-mail copié !",
+    "copy_error": "Copie impossible. Sélectionnez l’adresse manuellement.",
+    "status": "Mobile : Kénitra, Rabat, Casablanca · Maroc",
+    "linkedin": "Mon profil LinkedIn",
+    "cv": "Télécharger mon CV (PDF · français)",
+    "terminal": "Ouvrir le terminal"
+  },
+  "footer": {
+    "location": "Marrakech",
+    "note": "Site statique, sans cookies ni traqueurs.",
+    "motion_label": "Animations",
+    "motion_system": "Système",
+    "motion_reduce": "Réduites",
+    "motion_aria": "Préférence d’animation",
+    "back_top": "Retour en haut"
+  },
+  "terminal": {
+    "title": "anas@portfolio — terminal",
+    "close": "Fermer le terminal",
+    "input_label": "Saisir une commande",
+    "welcome": [
+      "Bienvenue dans le terminal de mon portfolio.",
+      "Tapez help pour voir les commandes disponibles."
+    ],
+    "help": [
+      [
+        "help",
+        "Afficher cette aide."
+      ],
+      [
+        "whoami",
+        "Qui je suis, en une ligne."
+      ],
+      [
+        "status",
+        "Diplôme, objectif et mobilité."
+      ],
+      [
+        "skills",
+        "Compétences pratiquées et notions."
+      ],
+      [
+        "projects",
+        "Lister les projets documentés."
+      ],
+      [
+        "open <1-4>",
+        "Afficher un projet dans la page."
+      ],
+      [
+        "contact",
+        "E-mail, LinkedIn et mobilité."
+      ],
+      [
+        "cv",
+        "Ouvrir le CV en PDF."
+      ],
+      [
+        "theme dark|light|auto",
+        "Changer de thème."
+      ],
+      [
+        "lang fr|en|ar",
+        "Changer de langue."
+      ],
+      [
+        "clear",
+        "Vider le terminal."
+      ],
+      [
+        "exit",
+        "Fermer le terminal."
+      ]
+    ],
+    "whoami": "Anas Ait Elasri — Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé 2027. Objectif : support IT et Help Desk.",
+    "status": "Diplôme : Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité (diplômé 2027)\nObjectif : technicien support IT / Help Desk\nMobilité : Kénitra, Rabat, Casablanca",
+    "skills": "Support : Windows 10/11, Rufus, Rescuezilla, dépannage postes et imprimantes, Jira\nRéseau : IP/subnetting, DHCP, DNS, Packet Tracer, Wireshark, Nmap\nSystèmes : Linux, VMware · notions SQL\nAutomatisation : Python, API, n8n, ffmpeg · notions Docker",
+    "projects_intro": "Projets documentés — tapez open <numéro> pour les afficher :",
+    "projects_list": [
+      "1. [Support] Un poste sans accès à Internet",
+      "2. [Réseau] Réseau d’entreprise sur Packet Tracer",
+      "3. [Réseau] Analyse du trafic entre un routeur et un client",
+      "4. [Automatisation] Analyse automatique d’une vidéo longue"
+    ],
+    "open_usage": "Usage : open <1-4>",
+    "open_invalid": "Projet introuvable. Choisissez un numéro entre 1 et 4.",
+    "contact": [
+      "E-mail : anasaitelasri@gmail.com",
+      "LinkedIn : linkedin.com/in/anas-ait-elasri",
+      "Mobilité : Kénitra, Rabat, Casablanca · Maroc"
+    ],
+    "cv_open": "Ouverture du CV (PDF, français)…",
+    "theme_usage": "Usage : theme dark | light | auto",
+    "theme_set": "Thème appliqué : {value}.",
+    "lang_usage": "Usage : lang fr | en | ar",
+    "lang_set": "Chargement de la version {value}…",
+    "not_found": "Commande inconnue : {cmd}. Tapez help pour la liste des commandes.",
+    "exit_msg": "Fermeture du terminal…"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "kicker": "03 / evidence",
+  "title": "Projects",
+  "intro": "One real incident, two networking labs and a personal automation project — presented as technical case files.",
+  "filters": [
+    {"id": "all", "label": "All"},
+    {"id": "support", "label": "Support"},
+    {"id": "network", "label": "Networking"},
+    {"id": "automation", "label": "Automation"}
+  ],
+  "incident": {
+    "id": "incident",
+    "ticket": "INC-2026-001",
+    "status": "Resolved",
+    "type": "Incident report · internship, August 2026",
+    "category": "support",
+    "category_label": "Support",
+    "title": "A workstation with no internet access",
+    "summary": "A real case I handled during my internship, written up as a support ticket: the problem, diagnosis, cause and fix.",
+    "details_label": "Read the report",
+    "rows": [
+      {"dt": "Problem", "dd": "A customer reports that a workstation cannot reach the internet."},
+      {"dt": "Diagnosis", "dd": "The router and the ISP connection were working, so I looked at the workstation. The connectivity test between the workstation and the router failed. The network adapter showed no fault. In the TCP/IPv4 settings, the IP address had been entered manually."},
+      {"dt": "Cause", "dd": "A static IP address that did not match the network, or conflicted with another device."},
+      {"dt": "Fix", "dd": "Switch to automatic IP assignment via DHCP. The connection came back."},
+      {"dt": "Good practice", "dd": "Let DHCP assign workstation addresses. Reserve static addresses for devices that need them, such as a printer, and keep a record of them."}
+    ],
+    "link": null
+  },
+  "items": [
+    {
+      "id": "packet-tracer",
+      "ticket": "TP-001",
+      "type": "Networking lab · CMC Tamansourt",
+      "category": "network",
+      "category_label": "Networking",
+      "title": "Enterprise network in Packet Tracer",
+      "summary": "Designed and troubleshot a topology with VLANs, inter-VLAN routing, a DHCP service and a DNS service.",
+      "tags": ["Packet Tracer", "VLAN", "DHCP", "DNS"],
+      "image": {"file": "packet-tracer.webp", "width": 1100, "height": 733, "alt": "Packet Tracer topology with the ADMIN, PRD and GUEST VLANs, router R1 and DHCP and DNS servers", "caption": "Lab topology: ADMIN, PRD and GUEST VLANs, router R1, and DHCP and DNS services."},
+      "link": {"url": "", "label": "View the project file"}
+    },
+    {
+      "id": "wireshark",
+      "ticket": "TP-002",
+      "type": "Networking lab · CMC Tamansourt",
+      "category": "network",
+      "category_label": "Networking",
+      "title": "Traffic analysis between a router and a client",
+      "summary": "Captured and read packets with Wireshark, from Kali Linux inside a VMware virtual machine, to see what travels between a workstation and the router.",
+      "tags": ["Wireshark", "Kali Linux", "VMware"],
+      "image": {"file": "wireshark.webp", "width": 589, "height": 460, "alt": "Wireshark packet capture", "caption": "Capture from the lab."},
+      "link": {"url": "", "label": "View the lab notes"}
+    },
+    {
+      "id": "automatisation",
+      "ticket": "AUTO-001",
+      "type": "Personal project · automation",
+      "category": "automation",
+      "category_label": "Automation",
+      "title": "Automatic analysis of a long video",
+      "summary": "A Python script that takes a 10–15 minute video, extracts the audio with ffmpeg, transcribes it with Groq Whisper, then has the text analysed by a language model (OpenRouter, with Groq as fallback). It produces a JSON and Markdown report highlighting time-stamped passages suitable for short clips.",
+      "tags": ["Python", "ffmpeg", "API", "JSON"],
+      "pipeline": ["Input video (10–15 min)", "Audio extraction — ffmpeg", "Transcription — Groq Whisper", "Analysis — OpenRouter, Groq fallback", "JSON + Markdown report"],
+      "image": {"file": "automatisation.webp", "width": 1100, "height": 733, "alt": "Project diagram: video, audio extraction, Whisper transcription, LLM analysis and a JSON/Markdown report", "caption": "Analysis pipeline diagram."},
+      "link": {"url": "", "label": "View the code on GitHub"}
+    }
+  ]
+}

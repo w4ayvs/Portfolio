@@ -1,0 +1,69 @@
+{
+  "kicker": "03 / preuves",
+  "title": "Projets",
+  "intro": "Un cas réel, deux travaux pratiques réseau et un projet personnel d’automatisation — présentés comme des dossiers techniques.",
+  "filters": [
+    {"id": "all", "label": "Tous"},
+    {"id": "support", "label": "Support"},
+    {"id": "network", "label": "Réseau"},
+    {"id": "automation", "label": "Automatisation"}
+  ],
+  "incident": {
+    "id": "incident",
+    "ticket": "INC-2026-001",
+    "status": "Résolu",
+    "type": "Fiche d’incident · stage, août 2026",
+    "category": "support",
+    "category_label": "Support",
+    "title": "Un poste sans accès à Internet",
+    "summary": "Un cas réel traité pendant mon stage, rédigé comme un ticket de support : le problème, le diagnostic, la cause et la solution.",
+    "details_label": "Lire la fiche",
+    "rows": [
+      {"dt": "Problème", "dd": "Un client signale qu’un poste de travail n’accède pas à Internet."},
+      {"dt": "Diagnostic", "dd": "Le routeur et la connexion du fournisseur d’accès fonctionnent, donc je cherche du côté du poste. Le test de connectivité entre le poste et le routeur échoue. La carte réseau ne montre aucun défaut. Dans les paramètres TCP/IPv4, l’adresse IP a été saisie à la main."},
+      {"dt": "Cause", "dd": "Une adresse IP fixe qui ne convient pas au réseau, ou qui entre en conflit avec un autre appareil."},
+      {"dt": "Solution", "dd": "Passage en obtention automatique de l’adresse, donc par DHCP. La connexion revient."},
+      {"dt": "Bonne pratique", "dd": "Laisser le DHCP attribuer les adresses des postes. Réserver les adresses fixes aux équipements qui en ont besoin, comme une imprimante, et les noter."}
+    ],
+    "link": null
+  },
+  "items": [
+    {
+      "id": "packet-tracer",
+      "ticket": "TP-001",
+      "type": "Travaux pratiques · CMC Tamansourt",
+      "category": "network",
+      "category_label": "Réseau",
+      "title": "Réseau d’entreprise sur Packet Tracer",
+      "summary": "Conception et dépannage d’une topologie avec des VLAN, du routage inter-VLAN, un service DHCP et un service DNS.",
+      "tags": ["Packet Tracer", "VLAN", "DHCP", "DNS"],
+      "image": {"file": "packet-tracer.webp", "width": 1100, "height": 733, "alt": "Topologie Packet Tracer avec les VLAN ADMIN, PRD et GUEST, le routeur R1 et les serveurs DHCP et DNS", "caption": "Topologie du TP : VLAN ADMIN, PRD et GUEST, routeur R1, services DHCP et DNS."},
+      "link": {"url": "", "label": "Voir le fichier du projet"}
+    },
+    {
+      "id": "wireshark",
+      "ticket": "TP-002",
+      "type": "Travaux pratiques · CMC Tamansourt",
+      "category": "network",
+      "category_label": "Réseau",
+      "title": "Analyse du trafic entre un routeur et un client",
+      "summary": "Capture et lecture de paquets avec Wireshark, depuis Kali Linux dans une machine virtuelle VMware, pour voir ce qui circule entre un poste et le routeur.",
+      "tags": ["Wireshark", "Kali Linux", "VMware"],
+      "image": {"file": "wireshark.webp", "width": 589, "height": 460, "alt": "Capture de paquets dans Wireshark", "caption": "Capture du TP."},
+      "link": {"url": "", "label": "Voir les notes du TP"}
+    },
+    {
+      "id": "automatisation",
+      "ticket": "AUTO-001",
+      "type": "Projet personnel · automatisation",
+      "category": "automation",
+      "category_label": "Automatisation",
+      "title": "Analyse automatique d’une vidéo longue",
+      "summary": "Un script Python qui prend une vidéo de 10 à 15 minutes, extrait l’audio avec ffmpeg, le transcrit avec Groq Whisper, puis fait analyser le texte par un modèle de langage (OpenRouter, avec Groq en secours). Il produit un rapport JSON et Markdown qui repère, avec leurs horodatages, les passages adaptés à des clips courts.",
+      "tags": ["Python", "ffmpeg", "API", "JSON"],
+      "pipeline": ["Vidéo d’entrée (10–15 min)", "Extraction audio — ffmpeg", "Transcription — Groq Whisper", "Analyse — OpenRouter, Groq en secours", "Rapport JSON + Markdown"],
+      "image": {"file": "automatisation.webp", "width": 1100, "height": 733, "alt": "Schéma du script : vidéo, extraction audio, transcription Whisper, analyse par LLM et rapport JSON/Markdown", "caption": "Schéma du pipeline d’analyse."},
+      "link": {"url": "", "label": "Voir le code sur GitHub"}
+    }
+  ]
+}
