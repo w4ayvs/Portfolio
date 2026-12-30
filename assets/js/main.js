@@ -513,7 +513,7 @@
     var closingTimer = null;
     var welcomeShown = false;
 
-    var defaultCommands = ['help', 'whoami', 'status', 'skills', 'projects', 'open', 'contact', 'cv', 'theme', 'lang', 'clear', 'exit'];
+    var defaultCommands = ['help', 'whoami', 'status', 'skills', 'projects', 'open', 'contact', 'cv', 'letter', 'theme', 'lang', 'clear', 'exit'];
     var commands = defaultCommands.slice();
     if (Array.isArray(TERM.help)) {
       TERM.help.forEach(function (row) {
@@ -823,6 +823,10 @@
         case 'cv':
           appendLine(TERM.cv_open || '', 'muted');
           if (DATA.cvUrl) window.open(DATA.cvUrl, '_blank', 'noopener');
+          break;
+        case 'letter':
+          appendLine(TERM.letter_open || '', 'muted');
+          if (DATA.letterUrl) window.open(DATA.letterUrl, '_blank', 'noopener');
           break;
         case 'theme':
           setThemeFromTerminal(arg);
