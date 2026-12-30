@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anas Ait Elasri · Technicien en infrastructure digitale, support IT et Help Desk</title>
+<meta name="description" content="Portfolio d’Anas Ait Elasri, technicien diplômé en infrastructure digitale (option cybersécurité), orienté support IT et Help Desk : compétences, projets, parcours et CV.">
+<meta name="theme-color" content="#0c1a24">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%A1%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!--
+  COMMENT MODIFIER CE SITE (voir README.md)
+  1. Mets ton CV final dans le même dossier, nommé : CV_Anas_AitElasri.pdf
+  2. Ajoute tes captures d’écran dans le dossier images/ avec les noms indiqués dans les <img> (si le fichier
+     n’existe pas, l’emplacement disparaît tout seul).
+  3. Pour afficher un lien de projet (GitHub, etc.) : retire l’attribut hidden de la balise <a class="projet-lien"> et mets l’adresse dans href.
+  4. Ne mets jamais de clé d’API, de mot de passe ni de données de clients dans ce site ou dans tes dépôts.
+-->
+
+<style>
+  :root {
+    --bg: #0c1a24;
+    --panel: #12242f;
+    --rule: #264152;
+    --text: #e3ecf0;
+    --muted: #93a9b5;
+    --accent: #f2b134;
+    --on-accent: #0c1a24;
+    --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 400 1.0625rem/1.65 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  a:hover { text-decoration-thickness: 2px; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .skip { position: absolute; left: 1rem; top: -4rem; background: var(--accent); color: var(--on-accent); padding: .5rem .9rem; z-index: 20; }
+  .skip:focus { top: 1rem; }
+  .wrap { width: min(1060px, 100% - 2.5rem); margin-inline: auto; }
+
+  /* navigation */
+  header.nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); border-bottom: 1px solid var(--rule); }
+  header.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.5rem; }
+  .logo { font: 600 1rem var(--mono); color: var(--text); text-decoration: none; }
+  .logo span { color: var(--accent); }
+  nav { min-width: 0; overflow-x: auto; scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
+  nav ul { display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0; width: max-content; }
+  nav a { color: var(--muted); text-decoration: none; font-size: .95rem; white-space: nowrap; }
+  nav a:hover { color: var(--text); }
+
+  /* hero */
+  .hero { padding: 4.5rem 0 4rem; border-bottom: 1px solid var(--rule); }
+  .hero .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3rem; align-items: center; }
+  h1 { font: 600 clamp(2.4rem, 5.5vw, 3.7rem)/1.05 var(--mono); letter-spacing: -.03em; margin: 0 0 1.1rem; }
+  .role { font: 500 1.15rem/1.45 var(--sans); color: var(--accent); margin: 0 0 1.1rem; }
+  .lead { max-width: 34rem; color: var(--text); margin: 0 0 1.8rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .btn { display: inline-block; padding: .7rem 1.2rem; border: 1.5px solid var(--accent); color: var(--accent); text-decoration: none; font-weight: 500; border-radius: 3px; transition: background .15s, color .15s; }
+  .btn:hover { background: var(--accent); color: var(--on-accent); }
+  .btn.plein { background: var(--accent); color: var(--on-accent); }
+  .btn.plein:hover { background: transparent; color: var(--accent); }
+
+  /* méthode en 4 étapes */
+  .methode { border: 1px solid var(--rule); background: var(--panel); border-radius: 4px; overflow: hidden; }
+  .methode-bar { padding: .55rem .9rem; border-bottom: 1px solid var(--rule); font: 500 .8rem var(--mono); color: var(--muted); }
+  .methode ol { list-style: none; margin: 0; padding: .3rem 0; }
+  .methode li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); gap: .9rem; padding: .85rem .9rem; border-left: 3px solid transparent; }
+  .methode .num { width: 2rem; height: 2rem; border: 1.5px solid var(--accent); border-radius: 50%; display: grid; place-items: center; font: 600 .9rem var(--mono); color: var(--accent); }
+  .methode h3 { font: 600 1rem/1.3 var(--sans); margin: .1rem 0 .15rem; }
+  .methode p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+  .methode li.cache { opacity: 0; }
+  .methode li.on { border-left-color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, transparent); }
+  .methode li.on .num { background: var(--accent); color: var(--on-accent); }
+  .methode .methode-note { padding: .7rem .9rem; border-top: 1px solid var(--rule); font-size: .85rem; }
+
+  /* sections */
+  section { padding: 4.2rem 0; border-bottom: 1px solid var(--rule); }
+  h2 { font: 600 1.6rem/1.2 var(--mono); letter-spacing: -.02em; margin: 0 0 2rem; }
+  h3 { font: 600 1.15rem/1.35 var(--sans); margin: 0 0 .4rem; }
+  .cols { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 2.5rem; }
+  .cols > h2 { margin: 0; }
+  .texte { max-width: 38rem; }
+  .texte p { margin: 0 0 1rem; }
+
+  /* compétences */
+  .legende { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 0 0 1.6rem; font-size: .9rem; color: var(--muted); }
+  .groupe { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 1rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+  .groupe:last-of-type { border-bottom: 1px solid var(--rule); }
+  .groupe h3 { font-size: 1rem; margin: 0; }
+  .liste { display: flex; flex-wrap: wrap; gap: .5rem .5rem; list-style: none; margin: 0; padding: 0; }
+  .liste li { display: inline-flex; align-items: center; gap: .5rem; font-size: .95rem; padding: .2rem .7rem .2rem .55rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--panel); }
+  .liste li::before { content: ""; width: .6rem; height: .6rem; border-radius: 50%; border: 2px solid var(--accent); }
+  .liste li.p::before { background: var(--accent); }
+  .legende span::before { content: ""; display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; border: 2px solid var(--accent); margin-right: .5rem; }
+  .legende span.p::before { background: var(--accent); }
+
+  /* projets */
+  .projet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 17rem); gap: 2rem; padding: 1.8rem 0; border-top: 1px solid var(--rule); }
+  .projet:last-of-type { border-bottom: 1px solid var(--rule); }
+  .type { font: 500 .85rem var(--mono); color: var(--accent); margin: 0 0 .35rem; }
+  .projet p { margin: 0 0 .9rem; max-width: 36rem; }
+  .outils { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; margin: 0 0 .9rem; padding: 0; }
+  .outils li { font: 400 .8rem var(--mono); color: var(--muted); border: 1px solid var(--rule); border-radius: 3px; padding: .1rem .5rem; }
+  .projet figure { margin: 0; }
+  .projet img { width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 3px; display: block; }
+  .projet figcaption { font-size: .8rem; color: var(--muted); margin-top: .4rem; }
+
+  /* fiche d'incident */
+  details.fiche { border: 1px solid var(--rule); background: var(--panel); border-radius: 4px; margin-top: .4rem; max-width: 40rem; }
+  details.fiche summary { cursor: pointer; padding: .8rem 1rem; font: 500 .9rem var(--mono); color: var(--accent); list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+  details.fiche summary::-webkit-details-marker { display: none; }
+  details.fiche summary::after { content: "+"; font-size: 1.2rem; line-height: 1; }
+  details.fiche[open] summary::after { content: "−"; }
+  details.fiche[open] summary { border-bottom: 1px solid var(--rule); }
+  .fiche dl { margin: 0; padding: .4rem 1rem 1rem; }
+  .fiche dt { font: 500 .85rem var(--mono); color: var(--muted); margin-top: .9rem; }
+  .fiche dd { margin: .15rem 0 0; }
+
+  /* parcours */
+  .frise { list-style: none; margin: 0; padding: 0 0 0 1.4rem; border-left: 2px solid var(--rule); }
+  .frise li { position: relative; padding: 0 0 1.8rem 1rem; }
+  .frise li::before { content: ""; position: absolute; left: -2.02rem; top: .5rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
+  .frise li.cours::before { background: var(--accent); }
+  .date { font: 500 .85rem var(--mono); color: var(--accent); margin: 0 0 .2rem; }
+  .frise p { margin: .2rem 0 0; max-width: 36rem; color: var(--muted); }
+  .frise h3 { margin: 0; }
+  .deux { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
+  .petit { list-style: none; padding: 0; margin: 0; }
+  .petit li { padding: .7rem 0; border-top: 1px solid var(--rule); }
+  .petit li:last-child { border-bottom: 1px solid var(--rule); }
+  .petit small { display: block; color: var(--muted); font-size: .88rem; }
+
+  /* contact */
+  .contact a.grand { font: 500 clamp(1.1rem, 3vw, 1.6rem) var(--mono); word-break: break-all; }
+  .contact p { max-width: 36rem; }
+  footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .9rem; }
+
+  @media (max-width: 860px) {
+    .hero .wrap, .cols, .projet, .deux, .groupe { grid-template-columns: minmax(0, 1fr); }
+    .hero .wrap { gap: 2.2rem; }
+    .cols { gap: 1.2rem; }
+    .cols > h2 { margin-bottom: .6rem; }
+    .deux { gap: 2.5rem; }
+    .groupe { gap: .6rem; }
+    section { padding: 3rem 0; }
+    nav ul { gap: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#haut">anas<span>@</span>portfolio</a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ===== EN-TÊTE ===== -->
+  <div class="hero" id="haut">
+    <div class="wrap">
+      <div>
+        <h1>Anas Ait Elasri</h1>
+        <p class="role">Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé 2027</p>
+        <p class="lead">Technicien diplômé en infrastructure digitale, je vise le support IT et le Help Desk. J’aime chercher la cause d’une panne étape par étape, puis l’expliquer simplement à la personne qui en a besoin.</p>
+        <div class="actions">
+          <a class="btn plein" href="CV_Anas_AitElasri.pdf" download>Télécharger mon CV</a>
+          <a class="btn" href="#contact">Me contacter</a>
+        </div>
+      </div>
+
+      <div class="methode" aria-label="Ma méthode de dépannage en 4 étapes">
+        <div class="methode-bar">ma méthode de dépannage, en 4 étapes</div>
+        <ol id="etapes">
+          <li>
+            <span class="num" aria-hidden="true">1</span>
+            <div><h3>Détecter</h3><p>Je comprends le problème avec l’utilisateur : que voit-il, depuis quand, qu’est-ce qui a changé ?</p></div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">2</span>
+            <div><h3>Diagnostiquer</h3><p>Je teste étape par étape, du plus simple au plus précis : branchements, réseau, configuration.</p></div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">3</span>
+            <div><h3>Corriger</h3><p>J’applique la solution, puis je vérifie que tout fonctionne vraiment.</p></div>
+          </li>
+          <li>
+            <span class="num" aria-hidden="true">4</span>
+            <div><h3>Documenter</h3><p>J’écris le problème et la solution dans un ticket (pratique sur Jira), pour que l’équipe retrouve la réponse.</p></div>
+          </li>
+        </ol>
+        <p class="methode-note">En cybersécurité, on suit la même logique face à une attaque : détecter, analyser, corriger, rendre compte.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== À PROPOS ===== -->
+  <section id="apropos">
+    <div class="wrap cols">
+      <h2>À propos</h2>
+      <div class="texte">
+        <p>Je suis diplômé de la formation d’Infrastructure Digitale, option Cybersécurité, du CMC Tamansourt à Marrakech (2027). Elle couvre le support, les réseaux, les systèmes et la cybersécurité.</p>
+        <p>Pendant ma formation, j’ai pratiqué : un stage d’un mois en dépannage de postes et d’imprimantes, des travaux pratiques réseau, et des projets personnels d’automatisation en Python.</p>
+        <p>Je cherche un poste de technicien support IT / Help Desk, où je peux apprendre sur le terrain et aider les utilisateurs au quotidien. Je suis mobile sur Kénitra, Rabat et Casablanca.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPÉTENCES ===== -->
+  <section id="competences">
+    <div class="wrap">
+      <h2>Compétences</h2>
+      <div class="legende">
+        <span class="p">Pratiqué en TP, en stage ou en projet</span>
+        <span>Notions vues en cours</span>
+      </div>
+
+      <div class="groupe">
+        <h3>Support</h3>
+        <ul class="liste">
+          <li class="p"><span class="sr">Pratiqué : </span>Installation de Windows 10/11</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Clés bootables (Rufus)</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Clonage de disques (Rescuezilla)</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Dépannage de postes et d’imprimantes</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Ticketing (Jira)</li>
+        </ul>
+      </div>
+      <div class="groupe">
+        <h3>Réseau</h3>
+        <ul class="liste">
+          <li class="p"><span class="sr">Pratiqué : </span>Adressage IP et subnetting</li>
+          <li class="p"><span class="sr">Pratiqué : </span>DHCP et DNS</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Packet Tracer</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Wireshark</li>
+          <li class="p"><span class="sr">Pratiqué : </span>Nmap</li>
+          <li><span class="sr">Notions : </span>VLAN et routage inter-VLAN</li>
+        </ul>
+      </div>
+      <div class="groupe">
+        <h3>Systèmes et données</h3>
+        <ul class="liste">
+          <li class="p"><span class="sr">Pratiqué : </span>Linux (Mint, Ubuntu, Kali)</li>
+          <li class="p"><span class="sr">Pratiqué : </span>VMware</li>
+          <li><span class="sr">Notions : </span>SQL</li>
+        </ul>
+      </div>
+      <div class="groupe">
+        <h3>Automatisation</h3>
+        <ul class="liste">
+          <li class="p"><span class="sr">Pratiqué : </span>Python</li>
+          <li class="p"><span class="sr">Pratiqué : </span>API (Gemini, OpenRouter)</li>
+          <li class="p"><span class="sr">Pratiqué : </span>n8n</li>
+          <li class="p"><span class="sr">Pratiqué : </span>ffmpeg</li>
+          <li><span class="sr">Notions : </span>Docker</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJETS ===== -->
+  <section id="projets">
+    <div class="wrap">
+      <h2>Projets</h2>
+
+      <article class="projet">
+        <div>
+          <p class="type">Fiche d’incident · stage, août 2026</p>
+          <h3>Un poste sans accès à internet</h3>
+          <p>Un cas réel traité pendant mon stage, rédigé comme un ticket de support : le problème, le diagnostic, la cause et la solution.</p>
+          <details class="fiche">
+            <summary>Lire la fiche</summary>
+            <dl>
+              <dt>Problème</dt>
+              <dd>Un client signale qu’un poste de travail n’accède pas à internet.</dd>
+              <dt>Diagnostic</dt>
+              <dd>Le routeur et la connexion du fournisseur d’accès fonctionnent, donc je cherche du côté du poste. Le test de connectivité entre le poste et le routeur échoue. La carte réseau ne montre aucun défaut. Dans les paramètres TCP/IPv4, l’adresse IP a été saisie à la main.</dd>
+              <dt>Cause</dt>
+              <dd>Une adresse IP fixe qui ne convient pas au réseau, ou qui entre en conflit avec un autre appareil.</dd>
+              <dt>Solution</dt>
+              <dd>Passage en obtention automatique de l’adresse, donc par DHCP. La connexion revient.</dd>
+              <dt>Bonne pratique</dt>
+              <dd>Laisser le DHCP attribuer les adresses des postes. Réserver les adresses fixes aux équipements qui en ont besoin, comme une imprimante, et les noter.</dd>
+            </dl>
+          </details>
+        </div>
+      </article>
+
+      <article class="projet">
+        <div>
+          <p class="type">Travaux pratiques · CMC Tamansourt</p>
+          <h3>Réseau d’entreprise sur Packet Tracer</h3>
+          <p>Conception et dépannage d’une topologie avec des VLAN, du routage inter-VLAN, un service DHCP et un service DNS.</p>
+          <ul class="outils"><li>Packet Tracer</li><li>VLAN</li><li>DHCP</li><li>DNS</li></ul>
+          <a class="projet-lien" href="#" hidden>Voir le fichier du projet</a>
+        </div>
+        <figure>
+          <img src="images/packet-tracer.png" alt="Topologie réseau réalisée sur Packet Tracer" loading="lazy" onerror="this.closest('figure').hidden=true">
+          <figcaption>Topologie du TP</figcaption>
+        </figure>
+      </article>
+
+      <article class="projet">
+        <div>
+          <p class="type">Travaux pratiques · CMC Tamansourt</p>
+          <h3>Analyse du trafic entre un routeur et un client</h3>
+          <p>Capture et lecture de paquets avec Wireshark, depuis Kali Linux dans une machine virtuelle VMware, pour voir ce qui circule entre un poste et le routeur.</p>
+          <ul class="outils"><li>Wireshark</li><li>Kali Linux</li><li>VMware</li></ul>
+          <a class="projet-lien" href="#" hidden>Voir les notes du TP</a>
+        </div>
+        <figure>
+          <img src="images/wireshark.png" alt="Capture de paquets dans Wireshark" loading="lazy" onerror="this.closest('figure').hidden=true">
+          <figcaption>Capture du TP</figcaption>
+        </figure>
+      </article>
+
+      <article class="projet">
+        <div>
+          <p class="type">Projet personnel · automatisation</p>
+          <h3>Analyse automatique d’une vidéo longue</h3>
+          <p>Un script Python qui prend une vidéo de 10 à 15 minutes, extrait l’audio avec ffmpeg, le transcrit avec Groq Whisper, puis fait analyser le texte par un modèle de langage (OpenRouter, avec Groq en secours). Il produit un rapport JSON et Markdown qui repère, avec leurs horodatages, les passages adaptés à des clips courts.</p>
+          <ul class="outils"><li>Python</li><li>ffmpeg</li><li>API</li><li>JSON</li></ul>
+          <a class="projet-lien" href="#" hidden>Voir le code sur GitHub</a>
+        </div>
+        <figure>
+          <img src="images/automatisation.png" alt="Rapport généré par le script d’analyse vidéo" loading="lazy" onerror="this.closest('figure').hidden=true">
+          <figcaption>Extrait du rapport généré</figcaption>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== PARCOURS ===== -->
+  <section id="parcours">
+    <div class="wrap">
+      <h2>Parcours</h2>
+      <ol class="frise">
+        <li>
+          <p class="date">Août 2026</p>
+          <h3>Stage d’un mois en support technique</h3>
+          <p>Point de vente de matériel électronique, Marrakech. Diagnostic et réparation d’imprimantes, installation de systèmes d’exploitation, dépannage de postes de travail.</p>
+        </li>
+        <li>
+          <p class="date">2025 – 2027</p>
+          <h3>Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé</h3>
+          <p>CMC Tamansourt, Marrakech.</p>
+        </li>
+        <li>
+          <p class="date">2023 – 2025</p>
+          <h3>DEUST MIPC</h3>
+          <p>Faculté des Sciences et Techniques.</p>
+        </li>
+        <li>
+          <p class="date">2023</p>
+          <h3>Baccalauréat scientifique, spécialité Physique</h3>
+          <p>Mention Bien.</p>
+        </li>
+      </ol>
+
+      <div class="deux">
+        <div>
+          <h3>Certifications et cours en ligne</h3>
+          <ul class="petit">
+            <li>Google IT Support Professional Certificate (Coursera)<small>3 cours terminés sur 6, la suite est en cours</small></li>
+            <li>Cisco Networking Academy (NetAcad), suivi sur Coursera<small>Terminé</small></li>
+            <li>Introduction to Cybersecurity Fundamentals (Coursera)<small>Terminé</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Langues</h3>
+          <ul class="petit">
+            <li>Arabe<small>Langue maternelle</small></li>
+            <li>Français<small>A2</small></li>
+            <li>Anglais<small>A2</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Pour un poste en support IT, un entretien ou une question sur mes projets, le plus simple est de m’écrire. Je suis mobile sur Kénitra, Rabat et Casablanca.</p>
+      <p><a class="grand" href="mailto:anasaitelasri@gmail.com">anasaitelasri@gmail.com</a></p>
+      <div class="actions">
+        <a class="btn" href="https://www.linkedin.com/in/anas-ait-elasri/" rel="noopener">Mon profil LinkedIn</a>
+        <a class="btn" href="CV_Anas_AitElasri.pdf" download>Télécharger mon CV</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="annee">2026</span> Anas Ait Elasri · Marrakech</div>
+</footer>
+
+<script>
+  // Année du pied de page
+  document.getElementById("annee").textContent = new Date().getFullYear();
+
+  // Les étapes s'affichent une à une, une seule fois (sauf si l'utilisateur réduit les animations).
+  (function () {
+    var lignes = Array.prototype.slice.call(document.querySelectorAll("#etapes > li"));
+    if (!lignes.length) return;
+    var reduit = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduit) return;
+    lignes.forEach(function (l) { l.classList.add("cache"); });
+    lignes.forEach(function (l, i) {
+      setTimeout(function () {
+        l.style.transition = "opacity .3s";
+        l.classList.remove("cache");
+        lignes.forEach(function (x) { x.classList.remove("on"); });
+        l.classList.add("on");
+        if (i === lignes.length - 1) setTimeout(function () { l.classList.remove("on"); }, 900);
+      }, 400 + i * 650);
+    });
+  })();
+</script>
+</body>
+</html>
