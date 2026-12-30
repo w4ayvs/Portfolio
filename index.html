@@ -145,6 +145,47 @@
   .contact p { max-width: 36rem; }
   footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .9rem; }
 
+  /* phases de la frise */
+  .phase { font: 600 .95rem var(--mono); color: var(--accent); margin: 2.4rem 0 1.2rem; }
+  .frise-bloc > .phase:first-child { margin-top: 0; }
+  .frise-bloc { margin-bottom: 3rem; }
+
+  /* cours */
+  .intro { color: var(--muted); max-width: 38rem; margin: -1rem 0 2rem; }
+  .modules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem; }
+  .modules h3 { font: 600 .95rem var(--mono); color: var(--accent); margin: 0 0 .8rem; }
+  .modules dl { margin: 0; }
+  .modules dl > div { padding: .85rem 0; border-top: 1px solid var(--rule); }
+  .modules dl > div:last-child { border-bottom: 1px solid var(--rule); }
+  .modules dt { font-weight: 600; line-height: 1.35; }
+  .modules dd { margin: .25rem 0 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+
+  /* objectifs */
+  .sous { margin-top: 3.6rem; }
+  .sous:first-of-type { margin-top: 0; }
+  .sous > h3 { font: 600 1.2rem/1.3 var(--mono); margin: 0 0 .6rem; }
+  .sous > .intro { margin: 0 0 1.6rem; }
+  .swot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+  .swot > div { background: var(--panel); padding: 1.3rem 1.4rem; }
+  .swot h4 { font: 600 1rem var(--mono); color: var(--accent); margin: 0; }
+  .swot small { display: block; color: var(--muted); font-size: .85rem; margin: .1rem 0 .7rem; }
+  .swot ul { margin: 0; padding-left: 1.1rem; }
+  .swot li { margin: .4rem 0; line-height: 1.5; }
+  .objectif { font: 500 1.25rem/1.5 var(--sans); max-width: 40rem; margin: 0 0 1.4rem; }
+  .smart { margin: 0; }
+  .smart > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1rem; padding: .9rem 0; border-top: 1px solid var(--rule); }
+  .smart > div:last-child { border-bottom: 1px solid var(--rule); }
+  .smart dt { font: 500 .9rem var(--mono); color: var(--accent); }
+  .smart dd { margin: 0; }
+  .vision { max-width: 40rem; margin: 1.6rem 0 0; color: var(--muted); }
+  .plan { list-style: none; margin: 0; padding: 0; }
+  .plan li { display: grid; grid-template-columns: 1.8rem minmax(0, 1.5fr) minmax(0, .8fr) minmax(0, 1.1fr); gap: 1.2rem; padding: 1rem 0; border-top: 1px solid var(--rule); }
+  .plan li:last-child { border-bottom: 1px solid var(--rule); }
+  .plan .n { font: 600 .9rem var(--mono); color: var(--accent); padding-top: .15rem; }
+  .plan h4 { margin: 0 0 .15rem; font: 600 1rem/1.4 var(--sans); }
+  .plan p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
+  .plan .lib { display: block; font: 500 .78rem var(--mono); color: var(--muted); margin-bottom: .15rem; }
+
   @media (max-width: 860px) {
     .hero .wrap, .cols, .projet, .deux, .groupe { grid-template-columns: minmax(0, 1fr); }
     .hero .wrap { gap: 2.2rem; }
@@ -154,6 +195,11 @@
     .groupe { gap: .6rem; }
     section { padding: 3rem 0; }
     nav ul { gap: 1rem; }
+    .modules, .swot, .smart > div { grid-template-columns: minmax(0, 1fr); }
+    .modules { gap: 2rem; }
+    .smart > div { gap: .2rem; }
+    .plan li { grid-template-columns: 1.8rem minmax(0, 1fr); gap: .6rem 1rem; }
+    .plan li > div:nth-of-type(2), .plan li > div:nth-of-type(3) { grid-column: 2; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -173,7 +219,9 @@
         <li><a href="#apropos">À propos</a></li>
         <li><a href="#competences">Compétences</a></li>
         <li><a href="#projets">Projets</a></li>
+        <li><a href="#cours">Cours</a></li>
         <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#objectifs">Objectifs</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -355,32 +403,105 @@
     </div>
   </section>
 
+  <!-- ===== COURS ===== -->
+  <section id="cours">
+    <div class="wrap">
+      <h2>Cours</h2>
+      <p class="intro">Les modules de ma formation, avec ce que chacun couvre.</p>
+      <div class="modules">
+        <div>
+          <h3>Systèmes et réseaux</h3>
+          <dl>
+            <div><dt>Fonctionnement d’un système d’exploitation</dt><dd>Les différents systèmes d’exploitation, leur rôle et leur fonctionnement.</dd></div>
+            <div><dt>Concevoir un réseau informatique</dt><dd>Les topologies réseau et leur configuration sous Packet Tracer.</dd></div>
+            <div><dt>Gérer une infrastructure virtualisée</dt><dd>Les types d’hyperviseurs et les solutions de virtualisation.</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Automatisation et données</h3>
+          <dl>
+            <div><dt>Automatisation des tâches d’administration</dt><dd>Des scripts Python pour automatiser des tâches d’administration.</dd></div>
+            <div><dt>Les enjeux d’un système d’information</dt><dd>Les étapes d’un système d’information et les bases de données avec SQL.</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h3>Cybersécurité</h3>
+          <dl>
+            <div><dt>Sécuriser un système d’information</dt><dd>Disponibilité, intégrité et confidentialité, et le triple A : authentification, autorisation, traçabilité. Module de spécialité de 2<sup>e</sup> année.</dd></div>
+            <div><dt>Méthodologies des tests d’intrusion</dt><dd>Les étapes d’un test d’intrusion dans un cadre légal, de la réunion avec le client au rapport, avec l’OSINT et les outils.</dd></div>
+            <div><dt>Attaques et incidents de cybersécurité</dt><dd>Les types d’attaques et la gestion des incidents.</dd></div>
+            <div><dt>Méthodes d’investigation numérique</dt><dd>Les méthodes pour enquêter après un incident.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== PARCOURS ===== -->
   <section id="parcours">
     <div class="wrap">
       <h2>Parcours</h2>
-      <ol class="frise">
-        <li>
-          <p class="date">Août 2026</p>
-          <h3>Stage d’un mois en support technique</h3>
-          <p>Point de vente de matériel électronique, Marrakech. Diagnostic et réparation d’imprimantes, installation de systèmes d’exploitation, dépannage de postes de travail.</p>
-        </li>
-        <li>
-          <p class="date">2025 – 2027</p>
-          <h3>Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé</h3>
-          <p>CMC Tamansourt, Marrakech.</p>
-        </li>
-        <li>
-          <p class="date">2023 – 2025</p>
-          <h3>DEUST MIPC</h3>
-          <p>Faculté des Sciences et Techniques.</p>
-        </li>
-        <li>
-          <p class="date">2023</p>
-          <h3>Baccalauréat scientifique, spécialité Physique</h3>
-          <p>Mention Bien.</p>
-        </li>
-      </ol>
+      <div class="frise-bloc">
+        <h3 class="phase">Passé</h3>
+        <ol class="frise">
+          <li>
+            <p class="date">2003</p>
+            <h3>Naissance</h3>
+          </li>
+          <li>
+            <p class="date">Vers 2010</p>
+            <h3>Début de l’école primaire</h3>
+          </li>
+          <li>
+            <p class="date">2023</p>
+            <h3>Baccalauréat scientifique, spécialité Physique</h3>
+            <p>Mention Bien.</p>
+          </li>
+          <li>
+            <p class="date">2023 – 2025</p>
+            <h3>DEUST MIPC</h3>
+            <p>Deux années à la Faculté des Sciences et Techniques.</p>
+          </li>
+        </ol>
+
+        <h3 class="phase">Présent</h3>
+        <ol class="frise">
+          <li class="cours">
+            <p class="date">2025 – 2027</p>
+            <h3>Technicien Spécialisé en Infrastructure Digitale, option Cybersécurité, diplômé</h3>
+            <p>CMC Tamansourt, Marrakech.</p>
+          </li>
+          <li>
+            <p class="date">Août 2026</p>
+            <h3>Stage d’un mois en support technique</h3>
+            <p>Point de vente de matériel électronique, Marrakech. Diagnostic et réparation d’imprimantes, installation de systèmes d’exploitation, dépannage de postes de travail.</p>
+          </li>
+          <li>
+            <p class="date">2026</p>
+            <h3>Projets personnels et auto-formation</h3>
+            <p>Scripts Python et workflows n8n, cours en ligne (Google IT Support), pratique sur TryHackMe.</p>
+          </li>
+        </ol>
+
+        <h3 class="phase">Futur</h3>
+        <ol class="frise">
+          <li>
+            <p class="date">Premier objectif</p>
+            <h3>Un poste de technicien support IT / Help Desk</h3>
+            <p>Pour comprendre comment fonctionne un vrai système d’information, avant de le sécuriser.</p>
+          </li>
+          <li>
+            <p class="date">Ensuite</p>
+            <h3>Une licence professionnelle</h3>
+            <p>Pour continuer mes études tout en travaillant.</p>
+          </li>
+          <li>
+            <p class="date">À long terme</p>
+            <h3>Un poste d’investigation en cybersécurité</h3>
+            <p>Analyse d’incidents et renseignement sur les menaces, au service de mon pays.</p>
+          </li>
+        </ol>
+      </div>
 
       <div class="deux">
         <div>
@@ -399,6 +520,105 @@
             <li>Anglais<small>A2</small></li>
           </ul>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OBJECTIFS ===== -->
+  <section id="objectifs">
+    <div class="wrap">
+      <h2>Objectifs et plan d’action</h2>
+
+      <div class="sous">
+        <h3>Analyse SWOT</h3>
+        <p class="intro">Où j’en suis aujourd’hui, avec mes points forts et ce que je dois améliorer.</p>
+        <div class="swot">
+          <div>
+            <h4>Forces</h4><small>Ce qui vient de moi</small>
+            <ul>
+              <li>Je me forme seul : TryHackMe, tutoriels, projets Python et n8n.</li>
+              <li>Je dépanne avec méthode, étape par étape (stage et TP).</li>
+              <li>Des bases solides en réseau et en systèmes.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Faiblesses</h4><small>Ce que je travaille</small>
+            <ul>
+              <li>Mon niveau de langues (A2), que je veux améliorer.</li>
+              <li>La communication et la prise de parole en public.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Opportunités</h4><small>Ce qui vient de l’extérieur</small>
+            <ul>
+              <li>Une demande forte en support IT : beaucoup d’entreprises, de clients et de problèmes techniques au quotidien.</li>
+              <li>La digitalisation du Maroc (stratégie Maroc Digital 2030, data centers) crée des besoins en infrastructure et en sécurité.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Menaces</h4><small>Ce qui peut me freiner</small>
+            <ul>
+              <li>Le manque d’expérience en entreprise.</li>
+              <li>Des offres qui demandent un bon niveau de francais.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="sous">
+        <h3>Objectif SMART</h3>
+        <p class="objectif">Décrocher un poste de technicien support IT / Help Desk au Maroc dans les 6 mois suivant mon diplôme.</p>
+        <dl class="smart">
+          <div><dt>Spécifique</dt><dd>Un poste de technicien support IT / Help Desk, dans une entreprise au Maroc.</dd></div>
+          <div><dt>Mesurable</dt><dd>5 candidatures ciblées par mois, suivies dans un tableau, jusqu’à obtenir au moins une offre.</dd></div>
+          <div><dt>Atteignable</dt><dd>J’ai déjà un stage de dépannage, des bases en réseau et en systèmes, un début de certificat Google IT Support et ce portfolio.</dd></div>
+          <div><dt>Réaliste</dt><dd>Le support IT m’apprend comment fonctionne un vrai système, ce qu’il faut connaître pour le sécuriser ensuite.</dd></div>
+          <div><dt>Temporel</dt><dd>Dans les 6 mois après mon diplôme de 2027.</dd></div>
+        </dl>
+        <p class="vision">Après un premier poste, je continue mes études en licence professionnelle. À long terme, je me vois dans un poste d’investigation en cybersécurité, pour mettre mes compétences au service de mon pays, dans le cadre de la stratégie Maroc Digital 2030 et du développement des data centers.</p>
+      </div>
+
+      <div class="sous">
+        <h3>Plan d’action</h3>
+        <p class="intro">Les actions concrètes pour atteindre cet objectif, avec un résultat à vérifier pour chacune.</p>
+        <ol class="plan">
+          <li>
+            <span class="n">1</span>
+            <div><h4>Terminer le certificat Google IT Support</h4><p>Il me reste 3 cours sur 6.</p></div>
+            <div><span class="lib">Quand</span>Mois 1 à 3</div>
+            <div><span class="lib">Résultat attendu</span>Les 6 cours validés et le certificat obtenu</div>
+          </li>
+          <li>
+            <span class="n">2</span>
+            <div><h4>Passer de A2 à B1 en langues</h4><p>30 minutes par jour de français et d’anglais.</p></div>
+            <div><span class="lib">Quand</span>Mois 1 à 6, un test tous les 2 mois</div>
+            <div><span class="lib">Résultat attendu</span>Niveau B1 au test du mois 6</div>
+          </li>
+          <li>
+            <span class="n">3</span>
+            <div><h4>M’entraîner à parler en public</h4><p>Présenter un projet en 5 minutes devant la classe ou en vidéo.</p></div>
+            <div><span class="lib">Quand</span>Une fois par mois</div>
+            <div><span class="lib">Résultat attendu</span>6 présentations et un retour d’un formateur</div>
+          </li>
+          <li>
+            <span class="n">4</span>
+            <div><h4>Pratiquer le support IT</h4><p>Créer des tickets dans Jira et écrire des fiches d’incident pour le portfolio.</p></div>
+            <div><span class="lib">Quand</span>Toutes les semaines</div>
+            <div><span class="lib">Résultat attendu</span>2 nouvelles fiches d’incident par mois</div>
+          </li>
+          <li>
+            <span class="n">5</span>
+            <div><h4>Candidater</h4><p>Postuler à des offres ciblées, avec un CV et une lettre adaptés. Relancer après 7 à 10 jours.</p></div>
+            <div><span class="lib">Quand</span>Dès le mois 1</div>
+            <div><span class="lib">Résultat attendu</span>5 candidatures par mois, au moins 3 entretiens et une offre en 6 mois</div>
+          </li>
+          <li>
+            <span class="n">6</span>
+            <div><h4>Préparer la licence professionnelle</h4><p>Choisir la formation et déposer mon dossier.</p></div>
+            <div><span class="lib">Quand</span>Après environ 1 an d’expérience</div>
+            <div><span class="lib">Résultat attendu</span>Un dossier déposé</div>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
